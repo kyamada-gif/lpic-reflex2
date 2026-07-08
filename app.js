@@ -901,33 +901,6 @@ const QUESTIONS = [{
   "id": 33,
   "source": "想定",
   "type": "single",
-  "question": "Bashスクリプトの関数定義として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "define function_name() コマンド end"
-  }, {
-    "label": "B",
-    "text": "function_name() { コマンド; }"
-  }, {
-    "label": "C",
-    "text": "def function_name(): コマンド"
-  }, {
-    "label": "D",
-    "text": "func function_name { コマンド }"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの関数定義として正しいも"],
-  "answerHints": ["function_name"],
-  "answerTexts": ["function_name() { コマンド; }"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 34,
-  "source": "想定",
-  "type": "single",
   "question": "Bashスクリプトで変数VARに値を代入する正しい記述はどれか。",
   "choices": [{
     "label": "A",
@@ -952,7 +925,7 @@ const QUESTIONS = [{
   "answerTexts": ["VAR=\"hello\""],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 35,
+  "id": 34,
   "source": "想定",
   "type": "single",
   "question": "Bashのif文で文字列が等しいか比較する正しい構文はどれか。",
@@ -979,34 +952,7 @@ const QUESTIONS = [{
   "answerTexts": ["if [ \"$A\" = \"$B\" ]; then"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 36,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトでforループを使って1から5まで表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "for (i=1; i<=5; i++) { echo $i; }"
-  }, {
-    "label": "B",
-    "text": "for i = 1 to 5 do echo $i done"
-  }, {
-    "label": "C",
-    "text": "for i in 1 2 3 4 5; do echo $i; done"
-  }, {
-    "label": "D",
-    "text": "foreach i (1 2 3 4 5) echo $i end"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトでfor"],
-  "answerHints": ["for i in"],
-  "answerTexts": ["for i in 1 2 3 4 5; do echo $i; done"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 37,
+  "id": 35,
   "source": "想定",
   "type": "single",
   "question": "Bashスクリプトの1行目に記述するシバン（shebang）として正しいものはどれか。",
@@ -1033,7 +979,7 @@ const QUESTIONS = [{
   "answerTexts": ["#!/bin/bash"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 38,
+  "id": 36,
   "source": "想定",
   "type": "single",
   "question": "Bashスクリプトの関数定義として誤っているものはどれか。",
@@ -1060,7 +1006,7 @@ const QUESTIONS = [{
   "answerTexts": ["define function_name() コマンド end"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 39,
+  "id": 37,
   "source": "想定",
   "type": "single",
   "question": "Bashスクリプトで直前のコマンドの終了ステータスを取得する変数はどれか。",
@@ -1087,61 +1033,7 @@ const QUESTIONS = [{
   "answerTexts": ["$?"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 40,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで変数VARに値を代入する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "$VAR = \"hello\""
-  }, {
-    "label": "B",
-    "text": "VAR = \"hello\""
-  }, {
-    "label": "C",
-    "text": "set VAR \"hello\""
-  }, {
-    "label": "D",
-    "text": "VAR=\"hello\""
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで変数"],
-  "answerHints": ["VAR="],
-  "answerTexts": ["VAR=\"hello\""],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 41,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトの関数定義として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "func function_name { コマンド }"
-  }, {
-    "label": "B",
-    "text": "def function_name(): コマンド"
-  }, {
-    "label": "C",
-    "text": "define function_name() コマンド end"
-  }, {
-    "label": "D",
-    "text": "function_name() { コマンド; }"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの関数定義として正しいも"],
-  "answerHints": ["function_name"],
-  "answerTexts": ["function_name() { コマンド; }"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 42,
+  "id": 38,
   "source": "想定",
   "type": "single",
   "question": "Bashのif文で文字列が等しいか比較する正しい構文はどれか。",
@@ -1168,7 +1060,7 @@ const QUESTIONS = [{
   "answerTexts": ["if [ \"$A\" = \"$B\" ]; then"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 43,
+  "id": 39,
   "source": "想定",
   "type": "single",
   "question": "環境変数を子プロセスに引き継ぐために使用するコマンドはどれか。",
@@ -1195,7 +1087,7 @@ const QUESTIONS = [{
   "answerTexts": ["export"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 44,
+  "id": 40,
   "source": "想定",
   "type": "single",
   "question": "Bashスクリプトの1行目に記述するシバン（shebang）として誤っているものはどれか。",
@@ -1222,34 +1114,7 @@ const QUESTIONS = [{
   "answerTexts": ["#/bin/bash"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 45,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashのif文で文字列が等しいか比較する正しい構文はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "if $A equals $B then"
-  }, {
-    "label": "B",
-    "text": "if { $A -eq $B } then"
-  }, {
-    "label": "C",
-    "text": "if [ \"$A\" = \"$B\" ]; then"
-  }, {
-    "label": "D",
-    "text": "if ( $A == $B ) then"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashの"],
-  "answerHints": ["if ["],
-  "answerTexts": ["if [ \"$A\" = \"$B\" ]; then"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 46,
+  "id": 41,
   "source": "想定",
   "type": "single",
   "question": "Bashスクリプトの1行目に記述するシバン（shebang）として誤っているものはどれか。",
@@ -1276,61 +1141,7 @@ const QUESTIONS = [{
   "answerTexts": ["##/bin/bash"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 47,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashのif文で文字列が等しいか比較する正しい構文はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "if ( $A == $B ) then"
-  }, {
-    "label": "B",
-    "text": "if [ \"$A\" = \"$B\" ]; then"
-  }, {
-    "label": "C",
-    "text": "if { $A -eq $B } then"
-  }, {
-    "label": "D",
-    "text": "if $A equals $B then"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashの"],
-  "answerHints": ["if ["],
-  "answerTexts": ["if [ \"$A\" = \"$B\" ]; then"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 48,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで変数VARに値を代入する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "VAR=\"hello\""
-  }, {
-    "label": "B",
-    "text": "set VAR \"hello\""
-  }, {
-    "label": "C",
-    "text": "$VAR = \"hello\""
-  }, {
-    "label": "D",
-    "text": "VAR = \"hello\""
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで変数"],
-  "answerHints": ["VAR="],
-  "answerTexts": ["VAR=\"hello\""],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 49,
+  "id": 42,
   "source": "想定",
   "type": "single",
   "question": "sourceコマンド（または . ）の機能として誤っているものはどれか。",
@@ -1357,142 +1168,7 @@ const QUESTIONS = [{
   "answerTexts": ["スクリプトのパーミッションを変更する"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 50,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで直前のコマンドの終了ステータスを取得する変数はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "$0"
-  }, {
-    "label": "B",
-    "text": "$!"
-  }, {
-    "label": "C",
-    "text": "$#"
-  }, {
-    "label": "D",
-    "text": "$?"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで直前の"],
-  "answerHints": ["$?"],
-  "answerTexts": ["$?"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 51,
-  "source": "想定",
-  "type": "single",
-  "question": "環境変数を子プロセスに引き継ぐために使用するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "set"
-  }, {
-    "label": "B",
-    "text": "export"
-  }, {
-    "label": "C",
-    "text": "declare"
-  }, {
-    "label": "D",
-    "text": "env"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["環境変数を"],
-  "answerHints": ["export"],
-  "answerTexts": ["export"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 52,
-  "source": "想定",
-  "type": "single",
-  "question": "環境変数を子プロセスに引き継ぐために使用するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "declare"
-  }, {
-    "label": "B",
-    "text": "export"
-  }, {
-    "label": "C",
-    "text": "env"
-  }, {
-    "label": "D",
-    "text": "set"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["環境変数を"],
-  "answerHints": ["export"],
-  "answerTexts": ["export"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 53,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで直前のコマンドの終了ステータスを取得する変数はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "$0"
-  }, {
-    "label": "B",
-    "text": "$?"
-  }, {
-    "label": "C",
-    "text": "$!"
-  }, {
-    "label": "D",
-    "text": "$#"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで直前の"],
-  "answerHints": ["$?"],
-  "answerTexts": ["$?"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 54,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashのif文で文字列が等しいか比較する正しい構文はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "if $A equals $B then"
-  }, {
-    "label": "B",
-    "text": "if ( $A == $B ) then"
-  }, {
-    "label": "C",
-    "text": "if [ \"$A\" = \"$B\" ]; then"
-  }, {
-    "label": "D",
-    "text": "if { $A -eq $B } then"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashの"],
-  "answerHints": ["if ["],
-  "answerTexts": ["if [ \"$A\" = \"$B\" ]; then"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 55,
+  "id": 43,
   "source": "想定",
   "type": "single",
   "question": "sourceコマンド（または . ）の機能として正しいものはどれか。",
@@ -1519,7 +1195,7 @@ const QUESTIONS = [{
   "answerTexts": ["現在のシェル環境でスクリプトを実行する"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 56,
+  "id": 44,
   "source": "想定",
   "type": "single",
   "question": "sourceコマンド（または . ）の機能として正しいものはどれか。",
@@ -1546,61 +1222,7 @@ const QUESTIONS = [{
   "answerTexts": ["現在のシェル環境でスクリプトを実行する"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 57,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトでforループを使って1から5まで表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "for i = 1 to 5 do echo $i done"
-  }, {
-    "label": "B",
-    "text": "for (i=1; i<=5; i++) { echo $i; }"
-  }, {
-    "label": "C",
-    "text": "foreach i (1 2 3 4 5) echo $i end"
-  }, {
-    "label": "D",
-    "text": "for i in 1 2 3 4 5; do echo $i; done"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトでfor"],
-  "answerHints": ["for i in"],
-  "answerTexts": ["for i in 1 2 3 4 5; do echo $i; done"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 58,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで変数VARに値を代入する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "set VAR \"hello\""
-  }, {
-    "label": "B",
-    "text": "VAR=\"hello\""
-  }, {
-    "label": "C",
-    "text": "$VAR = \"hello\""
-  }, {
-    "label": "D",
-    "text": "VAR = \"hello\""
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで変数"],
-  "answerHints": ["VAR="],
-  "answerTexts": ["VAR=\"hello\""],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 59,
+  "id": 45,
   "source": "想定",
   "type": "single",
   "question": "Bashスクリプトの1行目に記述するシバン（shebang）として正しいものはどれか。",
@@ -1627,196 +1249,7 @@ const QUESTIONS = [{
   "answerTexts": ["#!/bin/bash"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 60,
-  "source": "想定",
-  "type": "single",
-  "question": "sourceコマンド（または . ）の機能として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "スクリプトのパーミッションを変更する"
-  }, {
-    "label": "B",
-    "text": "スクリプトをバックグラウンドで実行する"
-  }, {
-    "label": "C",
-    "text": "新しいサブシェルでスクリプトを実行する"
-  }, {
-    "label": "D",
-    "text": "現在のシェル環境でスクリプトを実行する"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["sourceコマンド（または . ）の機能として正しいも"],
-  "answerHints": ["現在の"],
-  "answerTexts": ["現在のシェル環境でスクリプトを実行する"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 61,
-  "source": "想定",
-  "type": "single",
-  "question": "環境変数を子プロセスに引き継ぐために使用するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "set"
-  }, {
-    "label": "B",
-    "text": "env"
-  }, {
-    "label": "C",
-    "text": "declare"
-  }, {
-    "label": "D",
-    "text": "export"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["環境変数を"],
-  "answerHints": ["export"],
-  "answerTexts": ["export"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 62,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで直前のコマンドの終了ステータスを取得する変数はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "$?"
-  }, {
-    "label": "B",
-    "text": "$!"
-  }, {
-    "label": "C",
-    "text": "$0"
-  }, {
-    "label": "D",
-    "text": "$#"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで直前の"],
-  "answerHints": ["$?"],
-  "answerTexts": ["$?"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 63,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトの1行目に記述するシバン（shebang）として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "!#/bin/bash"
-  }, {
-    "label": "B",
-    "text": "#!/bin/bash"
-  }, {
-    "label": "C",
-    "text": "#/bin/bash"
-  }, {
-    "label": "D",
-    "text": "##/bin/bash"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの1行目に記述するシバン（shebang）として正しいも"],
-  "answerHints": ["#!"],
-  "answerTexts": ["#!/bin/bash"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 64,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトで変数VARに値を代入する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "$VAR = \"hello\""
-  }, {
-    "label": "B",
-    "text": "VAR=\"hello\""
-  }, {
-    "label": "C",
-    "text": "set VAR \"hello\""
-  }, {
-    "label": "D",
-    "text": "VAR = \"hello\""
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトで変数"],
-  "answerHints": ["VAR="],
-  "answerTexts": ["VAR=\"hello\""],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 65,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトの1行目に記述するシバン（shebang）として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "#/bin/bash"
-  }, {
-    "label": "B",
-    "text": "!#/bin/bash"
-  }, {
-    "label": "C",
-    "text": "#!/bin/bash"
-  }, {
-    "label": "D",
-    "text": "##/bin/bash"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの1行目に記述するシバン（shebang）として正しいも"],
-  "answerHints": ["#!"],
-  "answerTexts": ["#!/bin/bash"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 66,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトでforループを使って1から5まで表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "foreach i (1 2 3 4 5) echo $i end"
-  }, {
-    "label": "B",
-    "text": "for (i=1; i<=5; i++) { echo $i; }"
-  }, {
-    "label": "C",
-    "text": "for i = 1 to 5 do echo $i done"
-  }, {
-    "label": "D",
-    "text": "for i in 1 2 3 4 5; do echo $i; done"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトでfor"],
-  "answerHints": ["for i in"],
-  "answerTexts": ["for i in 1 2 3 4 5; do echo $i; done"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 67,
+  "id": 46,
   "source": "模試102",
   "type": "single",
   "question": "X11 設定ファイル xorg.conf はセクションにグループ化されています。セクション SectionName の内容はどのように表現されますか?",
@@ -1846,7 +1279,7 @@ const QUESTIONS = [{
   "answerTexts": ["Section \"SectionName\" を含む行と EndSection を含む行の間に配置されます。"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 68,
+  "id": 47,
   "source": "模試102",
   "type": "single",
   "question": "スクリーンリーダーの目的は何ですか?",
@@ -1876,7 +1309,7 @@ const QUESTIONS = [{
   "answerTexts": ["視覚障害者のニーズに対応するために、表示されたテキストを読み上げます。"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 69,
+  "id": 48,
   "source": "模試102",
   "type": "multi",
   "question": "SPICE によって提供される機能は次のどれですか?(2つ選択してください。)",
@@ -1906,7 +1339,7 @@ const QUESTIONS = [{
   "answerTexts": ["ローカル USB デバイスをリモートアプリケーションに接続します。", "リモートホスト上のグラフィカルアプリケーションにアクセスする。"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 70,
+  "id": 49,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nSSH で X11 転送を使用する場合、アプリケーションが正しい X11 サーバーに接続できるようにするために、リモートシェルで自動的に設定される環境変数は何ですか?(追加のコマンドや値を指定せずに、環境変数のみを指定します。)",
@@ -1921,7 +1354,7 @@ const QUESTIONS = [{
   "answerTexts": ["DISPLAY"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 71,
+  "id": 50,
   "source": "模試102",
   "type": "single",
   "question": "複数の X サーバーを実行しているマシンでは、プログラムはどのようにして X11 サーバーの異なるインスタンスを識別するのでしょうか?",
@@ -1951,7 +1384,7 @@ const QUESTIONS = [{
   "answerTexts": ["次のような表示名で: :1"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 72,
+  "id": 51,
   "source": "模試102",
   "type": "single",
   "question": "点字ディスプレイとは何を指しますか?",
@@ -1981,7 +1414,7 @@ const QUESTIONS = [{
   "answerTexts": ["小さな点を使用して文字を物理的に表現したもの。"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 73,
+  "id": 52,
   "source": "模試102",
   "type": "single",
   "question": "次のプロトコルのうち、仮想マシンのビデオカード出力にアクセスするために設計されているものはどれですか。",
@@ -2011,7 +1444,7 @@ const QUESTIONS = [{
   "answerTexts": ["SPICE"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 74,
+  "id": 53,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nX11 クライアントが接続先の X サーバーを決定するために使用する環境変数はどれですか?(先行するコマンドや値なしで変数名のみを指定します。)",
@@ -2026,7 +1459,7 @@ const QUESTIONS = [{
   "answerTexts": ["DISPLAY"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 75,
+  "id": 54,
   "source": "模試102",
   "type": "multi",
   "question": "次のタスクのうち、XDM や KDM などのディスプレイマネージャーによって処理されるのはどれですか(2つ選択してください)。",
@@ -2056,7 +1489,7 @@ const QUESTIONS = [{
   "answerTexts": ["ユーザーのデスクトップ環境を起動して準備します。", "ユーザーのログインを処理します。"],
   "chap": "第8章 ユーザーインターフェースとデスクトップ"
 }, {
-  "id": 76,
+  "id": 55,
   "source": "模試102",
   "type": "single",
   "question": "/etc/ に cron.allow も cron.deny も存在しない場合、次のどれが正しいですか?",
@@ -2086,7 +1519,7 @@ const QUESTIONS = [{
   "answerTexts": ["追加の構成がない場合、root のみがユーザー固有の crontab を作成できます。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 77,
+  "id": 56,
   "source": "模試102",
   "type": "single",
   "question": "次のユーザーの crontab エントリがあるとします:\n15 14 * * 1-5 /usr/local/bin/example.sh\nスクリプト /usr/local/bin/example.sh はいつ実行されますか?",
@@ -2116,7 +1549,7 @@ const QUESTIONS = [{
   "answerTexts": ["現地時間14時15分、月曜日から金曜日"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 78,
+  "id": 57,
   "source": "模試102",
   "type": "multi",
   "question": "/etc/group ファイルには、次のどのフィールドが含まれていますか?(2つ選択してください。)",
@@ -2146,7 +1579,7 @@ const QUESTIONS = [{
   "answerTexts": ["グループに属するユーザーのリスト。", "グループの名前。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 79,
+  "id": 58,
   "source": "模試102",
   "type": "single",
   "question": "ユーザーのパスワードの最終変更のデータが含まれているファイルはどれですか?",
@@ -2176,7 +1609,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/shadow"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 80,
+  "id": 59,
   "source": "模試102",
   "type": "single",
   "question": "特定のユーザーが at を使用してタスクをスケジュールできないようにするにはどうすればよいですか?",
@@ -2206,7 +1639,7 @@ const QUESTIONS = [{
   "answerTexts": ["特定のユーザーを /etc/at.deny ファイルに追加します。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 81,
+  "id": 60,
   "source": "模試102",
   "type": "single",
   "question": "systemd タイマーユニットに関して正しい記述は次のどれですか?",
@@ -2236,7 +1669,7 @@ const QUESTIONS = [{
   "answerTexts": ["各 systemd タイマーユニットは特定の systemd サービスユニットを制御します。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 82,
+  "id": 61,
   "source": "模試102",
   "type": "fill",
   "question": "空白を埋めてください。\nuseradd のどのオプションが新しいユーザーのホームディレクトリを作成し、一連の標準ファイルをプロビジョニングしますか?(値やパラメータを指定せずにオプション名のみを指定します。)",
@@ -2251,7 +1684,7 @@ const QUESTIONS = [{
   "answerTexts": ["-m"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 83,
+  "id": 62,
   "source": "模試102",
   "type": "single",
   "question": "システムのタイムゾーンを正しく構成することが重要なのはなぜですか?",
@@ -2281,7 +1714,7 @@ const QUESTIONS = [{
   "answerTexts": ["Unix タイムスタンプをローカル時間に変換するには、タイムゾーンの設定に依存するためです。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 84,
+  "id": 63,
   "source": "模試102",
   "type": "multi",
   "question": "次のフィールドのうち、グローバル /etc/crontab ファイルとユーザー固有の crontab ファイルの両方の標準形式で使用できるのはどれですか?(2つ選択してください。)",
@@ -2311,7 +1744,7 @@ const QUESTIONS = [{
   "answerTexts": ["分", "コマンド"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 85,
+  "id": 64,
   "source": "模試102",
   "type": "single",
   "question": "次の情報のうち、各ユーザーの /etc/shadow に保存されるのはどれですか。",
@@ -2341,7 +1774,7 @@ const QUESTIONS = [{
   "answerTexts": ["ユーザーのハッシュ化されたパスワード"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 86,
+  "id": 65,
   "source": "模試102",
   "type": "single",
   "question": "次のコマンドのうち、すべてのアクティブな systemd タイマーを表示するものはどれですか?",
@@ -2371,7 +1804,7 @@ const QUESTIONS = [{
   "answerTexts": ["systemctl list-timers"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 87,
+  "id": 66,
   "source": "模試102",
   "type": "single",
   "question": "通常ユーザーの UID がグループの GID と同一である場合、次の記述のうち正しいものはどれですか。",
@@ -2401,7 +1834,7 @@ const QUESTIONS = [{
   "answerTexts": ["UID と GID は互いに独立しているため、ユーザーとグループは引き続き利用可能です。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 88,
+  "id": 67,
   "source": "模試102",
   "type": "single",
   "question": "/etc/passwd のパスワードフィールドにあるどの文字が、暗号化されたパスワードが /etc/shadow に保存されていることを示すために使用されますか?",
@@ -2431,7 +1864,7 @@ const QUESTIONS = [{
   "answerTexts": ["x"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 89,
+  "id": 68,
   "source": "模試102",
   "type": "single",
   "question": "シャドウパスワードを使用すると、標準のシャドウなしパスワードと比較して、パスワードのセキュリティがどのように向上しますか?",
@@ -2461,7 +1894,7 @@ const QUESTIONS = [{
   "answerTexts": ["通常のユーザーはシャドウパスワードのパスワードハッシュにアクセスできません。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 90,
+  "id": 69,
   "source": "模試102",
   "type": "multi",
   "question": "次の環境変数のうち、locale.conf で定義できるものはどれですか?(2つ選択してください。)",
@@ -2491,7 +1924,7 @@ const QUESTIONS = [{
   "answerTexts": ["LC_ALL", "LC_TIME"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 91,
+  "id": 70,
   "source": "模試102",
   "type": "single",
   "question": "iconv コマンドの目的は何ですか?",
@@ -2518,7 +1951,7 @@ const QUESTIONS = [{
   "answerTexts": ["ファイルをある文字セットから別の文字セットに変換します。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 92,
+  "id": 71,
   "source": "模試102",
   "type": "single",
   "question": "次の getent 呼び出しのうち、既存のユーザーをすべて一覧表示するものはどれですか?",
@@ -2548,7 +1981,7 @@ const QUESTIONS = [{
   "answerTexts": ["getent passwd"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 93,
+  "id": 72,
   "source": "模試102",
   "type": "single",
   "question": "systemd タイマーユニットには次のどのセクションが存在しますか?",
@@ -2578,7 +2011,7 @@ const QUESTIONS = [{
   "answerTexts": ["[Timer]"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 94,
+  "id": 73,
   "source": "模試102",
   "type": "single",
   "question": "次のコマンドのうち、システムのタイムゾーンをカナダ東部時間に設定するものはどれですか?",
@@ -2608,7 +2041,7 @@ const QUESTIONS = [{
   "answerTexts": ["ln -s /usr/share/zoneinfo/Canada/Eastern /etc/localtime"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 95,
+  "id": 74,
   "source": "模試102",
   "type": "multi",
   "question": "useradd で指定できるものは何ですか?(2つ選択してください。)",
@@ -2638,7 +2071,7 @@ const QUESTIONS = [{
   "answerTexts": ["ユーザーのホームディレクトリへの絶対パス。", "ユーザーの数値ユーザー ID(UID)。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 96,
+  "id": 75,
   "source": "模試102",
   "type": "single",
   "question": "次のファイルのうち、ユーザーをプライマリグループに割り当てるのはどれですか。",
@@ -2668,7 +2101,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/passwd"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 97,
+  "id": 76,
   "source": "模試102",
   "type": "single",
   "question": "ファイル /etc/localtime について正しいのは何ですか?",
@@ -2698,7 +2131,7 @@ const QUESTIONS = [{
   "answerTexts": ["/usr/share/zoneinfo/Europe/Berlin などのタイムゾーン情報ファイルへのシンボリックリンクまたはそのコピーです。"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 98,
+  "id": 77,
   "source": "模試102",
   "type": "fill",
   "question": "空白を埋めてください。\n存在する場合、cron スケジュールシステムの使用を許可されているすべてのユーザーを含める必要があるファイルはどれですか?(パスを含むファイルの完全な名前を指定します。)",
@@ -2713,7 +2146,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/cron.allow"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 99,
+  "id": 78,
   "source": "模試102",
   "type": "single",
   "question": "国際化プログラムのメッセージの言語をポルトガル語(pt)に変更するには、ログインシェルを起動するときに次のコマンドのどれを実行する必要がありますか?",
@@ -2743,7 +2176,7 @@ const QUESTIONS = [{
   "answerTexts": ["export LC_MESSAGES=\"pt\""],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 100,
+  "id": 79,
   "source": "想定",
   "type": "single",
   "question": "/etc/shadowファイルの説明として誤っているものはどれか。",
@@ -2770,7 +2203,7 @@ const QUESTIONS = [{
   "answerTexts": ["ユーザーのホームディレクトリが定義される"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 101,
+  "id": 80,
   "source": "想定",
   "type": "single",
   "question": "/etc/shadowファイルの説明として誤っているものはどれか。",
@@ -2797,7 +2230,7 @@ const QUESTIONS = [{
   "answerTexts": ["ユーザーのログイン履歴が記録される"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 102,
+  "id": 81,
   "source": "想定",
   "type": "single",
   "question": "/etc/shadowファイルの説明として正しいものはどれか。",
@@ -2824,7 +2257,7 @@ const QUESTIONS = [{
   "answerTexts": ["ハッシュ化されたユーザーパスワードが格納される"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 103,
+  "id": 82,
   "source": "想定",
   "type": "single",
   "question": "/etc/shadowファイルの説明として正しいものはどれか。",
@@ -2851,7 +2284,7 @@ const QUESTIONS = [{
   "answerTexts": ["ハッシュ化されたユーザーパスワードが格納される"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 104,
+  "id": 83,
   "source": "想定",
   "type": "single",
   "question": "/etc/shadowファイルの説明として正しいものはどれか。",
@@ -2878,34 +2311,7 @@ const QUESTIONS = [{
   "answerTexts": ["ハッシュ化されたユーザーパスワードが格納される"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 105,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/shadowファイルの説明として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ユーザーのホームディレクトリが定義される"
-  }, {
-    "label": "B",
-    "text": "ユーザーのログイン履歴が記録される"
-  }, {
-    "label": "C",
-    "text": "グループメンバーシップが記録される"
-  }, {
-    "label": "D",
-    "text": "ハッシュ化されたユーザーパスワードが格納される"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/shadowファイルの説明として正しいも"],
-  "answerHints": ["ハッシュ"],
-  "answerTexts": ["ハッシュ化されたユーザーパスワードが格納される"],
-  "chap": "第9章 管理タスク"
-}, {
-  "id": 106,
+  "id": 84,
   "source": "想定",
   "type": "single",
   "question": "/etc/shadowファイルの説明として誤っているものはどれか。",
@@ -2932,7 +2338,7 @@ const QUESTIONS = [{
   "answerTexts": ["グループメンバーシップが記録される"],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 107,
+  "id": 85,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nこの変更を有効にするために、構成に新しい電子メール エイリアスを追加した後、どのコマンドを実行する必要がありますか?(パスを指定せず、必要なすべてのパラメータを含めてコマンドを指定します。)",
@@ -2947,7 +2353,7 @@ const QUESTIONS = [{
   "answerTexts": ["newaliases"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 108,
+  "id": 86,
   "source": "模試102",
   "type": "multi",
   "question": "次のコマンドのうち、印刷キュー内のジョブのリストを表示するものはどれですか?(2つ選択してください。)",
@@ -2977,7 +2383,7 @@ const QUESTIONS = [{
   "answerTexts": ["lpstat", "lpq"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 109,
+  "id": 87,
   "source": "模試102",
   "type": "single",
   "question": "NTP クライアントによって観察され修正される状況は次のどれですか?",
@@ -3007,7 +2413,7 @@ const QUESTIONS = [{
   "answerTexts": ["システムクロックと基準クロック間の時間のずれ。"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 110,
+  "id": 88,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nすべての sendmail 互換 MTA で使用できる、MTA のメールキューの内容を一覧表示するために使用されるコマンドはどれですか。(パスやパラメータを指定せずにコマンドのみを指定します。)",
@@ -3022,7 +2428,7 @@ const QUESTIONS = [{
   "answerTexts": ["mailq"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 111,
+  "id": 89,
   "source": "模試102",
   "type": "multi",
   "question": "date コマンドで実行できるタスクは次のどれですか?(2つ選択してください。)",
@@ -3052,7 +2458,7 @@ const QUESTIONS = [{
   "answerTexts": ["システムの日付と時刻を設定します。", "特定の形式で時間を表示します。"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 112,
+  "id": 90,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nsystemd に含まれるどのコマンドが、時間やユニット名などの基準で systemd ジャーナルからメッセージを選択することをサポートしていますか?(パスやパラメータを指定せずにコマンドのみを指定してください。)",
@@ -3067,7 +2473,7 @@ const QUESTIONS = [{
   "answerTexts": ["journalctl"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 113,
+  "id": 91,
   "source": "模試102",
   "type": "multi",
   "question": "systemd-journald を使用するシステムでは、次のコマンドのどれがシステムログに Howdy メッセージを追加しますか?(2つ選択してください。)",
@@ -3097,7 +2503,7 @@ const QUESTIONS = [{
   "answerTexts": ["logger Howdy", "systemd-cat echo Howdy"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 114,
+  "id": 92,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nハードウェアクロックをシステムクロックに同期するために使用されるコマンドはどれですか?(パスやパラメータを指定せずにコマンドのみを指定します。)",
@@ -3112,7 +2518,7 @@ const QUESTIONS = [{
   "answerTexts": ["hwclock"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 115,
+  "id": 93,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\n/etc/ntp.conf ファイルのどのオプションが、時間情報を照会する外部 NTP ソースを指定しますか?(値やパラメータを指定せずにオプション名のみを指定します。)",
@@ -3127,7 +2533,7 @@ const QUESTIONS = [{
   "answerTexts": ["server"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 116,
+  "id": 94,
   "source": "模試102",
   "type": "single",
   "question": "次のコマンドのうち、キューに入れられたすべての印刷ジョブを一覧表示するものはどれですか?",
@@ -3157,7 +2563,7 @@ const QUESTIONS = [{
   "answerTexts": ["lpq"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 117,
+  "id": 95,
   "source": "模試102",
   "type": "multi",
   "question": "次のどれが syslog 機能(ファシリティ)ですか?(2つ選択してください。)",
@@ -3187,7 +2593,7 @@ const QUESTIONS = [{
   "answerTexts": ["local5", "mail"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 118,
+  "id": 96,
   "source": "模試102",
   "type": "single",
   "question": "次のプロトコルのうち、オープンリレーという用語に関連するものはどれですか?",
@@ -3217,7 +2623,7 @@ const QUESTIONS = [{
   "answerTexts": ["SMTP"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 119,
+  "id": 97,
   "source": "模試102",
   "type": "fill",
   "question": "空白を記入してください。\nCUPS の設定ファイルが含まれている最上位ディレクトリは何ですか?(ディレクトリへのフルパスを指定してください。)",
@@ -3232,7 +2638,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/cups/"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 120,
+  "id": 98,
   "source": "模試102",
   "type": "single",
   "question": "systemd ジャーナルには何が保存されますか?",
@@ -3262,7 +2668,7 @@ const QUESTIONS = [{
   "answerTexts": ["/run/log/journal/ または /var/log/journal/"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 121,
+  "id": 99,
   "source": "模試102",
   "type": "multi",
   "question": "journalctl で出力の時間枠を制限するために使用されるパラメータは次のどれですか(2つ選択してください)。",
@@ -3292,7 +2698,7 @@ const QUESTIONS = [{
   "answerTexts": ["--since=", "--until="],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 122,
+  "id": 100,
   "source": "模試102",
   "type": "single",
   "question": "~/.forward ファイルに関して正しいのは何ですか?",
@@ -3322,7 +2728,7 @@ const QUESTIONS = [{
   "answerTexts": ["正しく設定されている場合、~/.forward を使用して各受信メールを1人以上の他の受信者に転送できます。"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 123,
+  "id": 101,
   "source": "模試102",
   "type": "single",
   "question": "sendmail コマンドに関して正しいのは次のうちどれですか?",
@@ -3352,7 +2758,7 @@ const QUESTIONS = [{
   "answerTexts": ["Postfix や Exim を含むすべての一般的な MTA は、sendmail コマンドを提供します。"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 124,
+  "id": 102,
   "source": "模試102",
   "type": "single",
   "question": "システムログをローテーション、圧縮、メールで送信するために使用されるコマンドはどれですか。",
@@ -3382,7 +2788,7 @@ const QUESTIONS = [{
   "answerTexts": ["logrotate"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 125,
+  "id": 103,
   "source": "模試102",
   "type": "fill",
   "question": "空白を入力してください。\nnewaliases によって処理されるファイルはどれですか?(パスを含むファイルの完全な名前を指定します。)",
@@ -3397,7 +2803,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/aliases"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 126,
+  "id": 104,
   "source": "模試102",
   "type": "multi",
   "question": "chrony 構成ファイルの次のオプションのうち、リモートタイムソースを定義するものはどれですか(2つ選択してください)。",
@@ -3427,7 +2833,7 @@ const QUESTIONS = [{
   "answerTexts": ["pool", "server"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 127,
+  "id": 105,
   "source": "模試102",
   "type": "multi",
   "question": "systemd-journald に関する次の記述のうち正しいものはどれですか?(3つ選択してください。)",
@@ -3457,7 +2863,7 @@ const QUESTIONS = [{
   "answerTexts": ["ログメッセージを syslog に渡してさらに処理することができます。", "各メッセージの _UID や _PID などのメタデータを保持します。", "kern、user、auth などの syslog 機能をサポートします。"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 128,
+  "id": 106,
   "source": "模試102",
   "type": "single",
   "question": "初期同期を高速化するために、NTP サーバーへのポーリングの初期間隔を変更する chrony 構成ファイルのどのオプションですか?",
@@ -3487,7 +2893,7 @@ const QUESTIONS = [{
   "answerTexts": ["iburst"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 129,
+  "id": 107,
   "source": "模試102",
   "type": "single",
   "question": "CUPS 構成ディレクトリ内のどのファイルにプリンターの設定が含まれていますか?",
@@ -3517,7 +2923,7 @@ const QUESTIONS = [{
   "answerTexts": ["printers.conf"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 130,
+  "id": 108,
   "source": "模試102",
   "type": "single",
   "question": "/etc/syslog.conf の次のエントリのうち、すべてのメール関連イベントをファイル /var/log/maillog に書き込み、すべての重要(crit)イベントをリモートサーバー logger.example.com に送信するものはどれですか。",
@@ -3547,7 +2953,7 @@ const QUESTIONS = [{
   "answerTexts": ["mail.* /var/log/maillog mail.crit @logger.example.org"],
   "chap": "第10章 必須システムサービス"
 }, {
-  "id": 131,
+  "id": 109,
   "source": "模試102",
   "type": "multi",
   "question": "次のコマンドのうち、eth0 ネットワークインターフェイスを介して送受信されたバイト数を表示するものはどれですか(2つ選択してください)。",
@@ -3577,7 +2983,7 @@ const QUESTIONS = [{
   "answerTexts": ["ifconfig eth0", "ip -s link show eth0"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 132,
+  "id": 110,
   "source": "模試102",
   "type": "multi",
   "question": "次の nmcli サブコマンドのうちどれが存在しますか?(2つ選択してください。)",
@@ -3607,7 +3013,7 @@ const QUESTIONS = [{
   "answerTexts": ["nmcli device", "nmcli connection"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 133,
+  "id": 111,
   "source": "模試102",
   "type": "multi",
   "question": "次の IPv4 ネットワークのうち、プライベートアドレスの割り当てとプライベートルーティング用に IANA によって予約されているのはどれですか(3つ選択してください)。",
@@ -3637,7 +3043,7 @@ const QUESTIONS = [{
   "answerTexts": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 134,
+  "id": 112,
   "source": "模試102",
   "type": "multi",
   "question": "NetworkManager は、システムのネットワーク接続に関して次のどの状態を表示できますか?(2つ選択してください。)",
@@ -3667,7 +3073,7 @@ const QUESTIONS = [{
   "answerTexts": ["portal", "full"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 135,
+  "id": 113,
   "source": "模試102",
   "type": "fill",
   "question": "空白を埋めてください。\nローカルシステムのホスト名を設定するために使用されるコマンドはどれですか?(パスやパラメータを指定せずにコマンドのみを指定します。)",
@@ -3682,7 +3088,7 @@ const QUESTIONS = [{
   "answerTexts": ["hostname"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 136,
+  "id": 114,
   "source": "模試102",
   "type": "single",
   "question": "/etc/nsswitch.conf ファイルでは次の記述のうちどれが有効ですか?",
@@ -3712,7 +3118,7 @@ const QUESTIONS = [{
   "answerTexts": ["hosts: files dns"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 137,
+  "id": 115,
   "source": "模試102",
   "type": "multi",
   "question": "nmcli connection show に表示される次の接続タイプのうち、NetworkManager に存在する可能性があるのはどれですか?(3つ選択してください。)",
@@ -3742,7 +3148,7 @@ const QUESTIONS = [{
   "answerTexts": ["ethernet", "wifi", "bridge"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 138,
+  "id": 116,
   "source": "模試102",
   "type": "fill",
   "question": "空欄補充。\n/etc/network/interfaces や /etc/sysconfig/network-scripts/ifcfg-eth0 などのディストリビューション固有の設定に従ってネットワークインターフェイスを有効にするコマンドは何ですか?(パスやパラメータを指定せずにコマンドのみを指定してください。)",
@@ -3757,7 +3163,7 @@ const QUESTIONS = [{
   "answerTexts": ["ifup"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 139,
+  "id": 117,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nNetworkManager に含まれるどのコマンドが、コマンドラインで NetworkManager に簡単にアクセスできるようにする curses アプリケーションですか?(パスやパラメータを指定せずにコマンドのみを指定します。)",
@@ -3772,7 +3178,7 @@ const QUESTIONS = [{
   "answerTexts": ["nmtui"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 140,
+  "id": 118,
   "source": "模試102",
   "type": "single",
   "question": "Linux ワークステーションで、route コマンドを実行するとルーティングテーブルが表示されるまでに長い時間がかかります。これは以下のどのエラーを示していますか?",
@@ -3802,7 +3208,7 @@ const QUESTIONS = [{
   "answerTexts": ["デフォルトではルートがルーターと宛先の名前を解決しようとするため、DNS 解決が機能していない可能性があり、タイムアウトが発生する可能性があります。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 141,
+  "id": 119,
   "source": "模試102",
   "type": "multi",
   "question": "サブネット 203.0.113.64/28 の有効なホストアドレスは次のどれですか。(2つ選択してください。)",
@@ -3832,7 +3238,7 @@ const QUESTIONS = [{
   "answerTexts": ["203.0.113.78", "203.0.113.65"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 142,
+  "id": 120,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nオプションに応じて、開いている TCP 接続、ルーティングテーブル、およびネットワークインターフェイスの統計情報を表示できるコマンドは何ですか。(パスやパラメータを指定せずにコマンドのみを指定します。)",
@@ -3847,7 +3253,7 @@ const QUESTIONS = [{
   "answerTexts": ["netstat"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 143,
+  "id": 121,
   "source": "模試102",
   "type": "single",
   "question": "次のコマンドについて正しいのは何ですか?\nnmcli device wifi connect WIFIoI",
@@ -3877,7 +3283,7 @@ const QUESTIONS = [{
   "answerTexts": ["NetworkManager は新しい WiFi 接続 WIFIoI を作成し、アクティブ化します。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 144,
+  "id": 122,
   "source": "模試102",
   "type": "multi",
   "question": "次のコマンドのうち、システムの既存のディストリビューション固有の構成ファイルに基づいてネットワークインターフェイスを構成するものはどれですか。(2つ選択してください。)",
@@ -3907,7 +3313,7 @@ const QUESTIONS = [{
   "answerTexts": ["ifdown", "ifup"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 145,
+  "id": 123,
   "source": "模試102",
   "type": "multi",
   "question": "ディストリビューションのメカニズムを使用してネットワークインターフェイスを構成する Linux システム上の NetworkManager について正しいのは次のうちどれですか?(2つ選択してください。)",
@@ -3937,7 +3343,7 @@ const QUESTIONS = [{
   "answerTexts": ["NetworkManager は、デフォルトでは、すでに設定されているインターフェースを変更しません。", "NetworkManager は、ディストリビューションのネットワークインターフェイス構成を使用するように構成できます。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 146,
+  "id": 124,
   "source": "模試102",
   "type": "multi",
   "question": "システムの IP ルーティングテーブルからデフォルトゲートウェイを削除するコマンドはどれですか(2つ選択してください)。",
@@ -3967,7 +3373,7 @@ const QUESTIONS = [{
   "answerTexts": ["route del default", "ip route del default"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 147,
+  "id": 125,
   "source": "模試102",
   "type": "single",
   "question": "DNS デバッグに使用される次のツールのうち、どれがネームサーバーからの応答だけでなく、クエリの詳細も報告しますか?",
@@ -3997,7 +3403,7 @@ const QUESTIONS = [{
   "answerTexts": ["dig"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 148,
+  "id": 126,
   "source": "模試102",
   "type": "single",
   "question": "IPv6 ヘッダーのホップリミットフィールドに関して正しいのは何ですか?",
@@ -4027,7 +3433,7 @@ const QUESTIONS = [{
   "answerTexts": ["パケットを転送する各ルータは、フィールドの値を減らします。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 149,
+  "id": 127,
   "source": "模試102",
   "type": "multi",
   "question": "/etc/resolv.conf ファイルで使用できるキーワードは次のうちどれですか?(2つ選択してください。)",
@@ -4057,7 +3463,7 @@ const QUESTIONS = [{
   "answerTexts": ["search", "nameserver"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 150,
+  "id": 128,
   "source": "模試102",
   "type": "single",
   "question": "ping コマンドはデフォルトでどのように機能しますか?",
@@ -4087,7 +3493,7 @@ const QUESTIONS = [{
   "answerTexts": ["ICMP エコー要求をリモートホストに送信し、ICMP エコー応答の受信を待機します。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 151,
+  "id": 129,
   "source": "模試102",
   "type": "single",
   "question": "HTTPS サービスで使用される標準化された TCP ポートはどれですか?",
@@ -4117,7 +3523,7 @@ const QUESTIONS = [{
   "answerTexts": ["443"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 152,
+  "id": 130,
   "source": "模試102",
   "type": "single",
   "question": "IPv6 について正しいのは次のうちどれですか?",
@@ -4147,7 +3553,7 @@ const QUESTIONS = [{
   "answerTexts": ["IPv6 ではブロードキャストアドレスはサポートされなくなりました。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 153,
+  "id": 131,
   "source": "模試102",
   "type": "single",
   "question": "次のどれが有効な IPv6 アドレスですか?",
@@ -4177,7 +3583,7 @@ const QUESTIONS = [{
   "answerTexts": ["2001:db8:3241::1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 154,
+  "id": 132,
   "source": "模試102",
   "type": "single",
   "question": "IPv4 サブネット 192.168.2.128/26 内の一意のホストに使用できる IP アドレスの数はいくつですか?",
@@ -4207,7 +3613,7 @@ const QUESTIONS = [{
   "answerTexts": ["62"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 155,
+  "id": 133,
   "source": "模試102",
   "type": "multi",
   "question": "ip コマンドの使用の結果として、次のどの変更が発生する可能性がありますか?(3つ選択してください。)",
@@ -4237,7 +3643,7 @@ const QUESTIONS = [{
   "answerTexts": ["ネットワークインターフェイスがアクティブまたは非アクティブになる場合があります。", "IP アドレスは変更される可能性があります。", "ルーティングテーブルが変更される場合があります。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 156,
+  "id": 134,
   "source": "模試102",
   "type": "fill",
   "question": "空欄補充。\n以前は非アクティブだったネットワークインターフェイス eth0 をアクティブにするためのコマンド\nip link set ____ dev eth0 に欠けているパラメータはどれですか?(コマンド、パス、または追加オプションを指定せずにパラメータのみを指定します。)",
@@ -4252,7 +3658,7 @@ const QUESTIONS = [{
   "answerTexts": ["up"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 157,
+  "id": 135,
   "source": "想定",
   "type": "single",
   "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
@@ -4279,7 +3685,7 @@ const QUESTIONS = [{
   "answerTexts": ["-tlnp"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 158,
+  "id": 136,
   "source": "想定",
   "type": "single",
   "question": "/etc/hostsファイルの用途として正しいものはどれか。",
@@ -4306,7 +3712,7 @@ const QUESTIONS = [{
   "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 159,
+  "id": 137,
   "source": "想定",
   "type": "single",
   "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
@@ -4333,7 +3739,7 @@ const QUESTIONS = [{
   "answerTexts": ["SYN → SYN-ACK → ACK"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 160,
+  "id": 138,
   "source": "想定",
   "type": "single",
   "question": "ポート番号443が使用するプロトコルはどれか。",
@@ -4360,7 +3766,7 @@ const QUESTIONS = [{
   "answerTexts": ["HTTPS"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 161,
+  "id": 139,
   "source": "想定",
   "type": "single",
   "question": "/etc/resolv.confの役割として正しいものはどれか。",
@@ -4387,7 +3793,7 @@ const QUESTIONS = [{
   "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 162,
+  "id": 140,
   "source": "想定",
   "type": "single",
   "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
@@ -4414,7 +3820,7 @@ const QUESTIONS = [{
   "answerTexts": ["8ビット"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 163,
+  "id": 141,
   "source": "想定",
   "type": "single",
   "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
@@ -4441,7 +3847,7 @@ const QUESTIONS = [{
   "answerTexts": ["SYN → SYN-ACK → ACK"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 164,
+  "id": 142,
   "source": "想定",
   "type": "single",
   "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
@@ -4468,7 +3874,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip addr show"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 165,
+  "id": 143,
   "source": "想定",
   "type": "single",
   "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
@@ -4495,7 +3901,7 @@ const QUESTIONS = [{
   "answerTexts": ["8ビット"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 166,
+  "id": 144,
   "source": "想定",
   "type": "single",
   "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
@@ -4522,7 +3928,7 @@ const QUESTIONS = [{
   "answerTexts": ["-tlnp"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 167,
+  "id": 145,
   "source": "想定",
   "type": "single",
   "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
@@ -4549,7 +3955,7 @@ const QUESTIONS = [{
   "answerTexts": ["SYN → SYN-ACK → ACK"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 168,
+  "id": 146,
   "source": "想定",
   "type": "single",
   "question": "/etc/hostsファイルの用途として正しいものはどれか。",
@@ -4576,34 +3982,7 @@ const QUESTIONS = [{
   "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 169,
-  "source": "想定",
-  "type": "single",
-  "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ACK → SYN → SYN-ACK"
-  }, {
-    "label": "B",
-    "text": "SYN → SYN-ACK → ACK"
-  }, {
-    "label": "C",
-    "text": "SYN-ACK → SYN → ACK"
-  }, {
-    "label": "D",
-    "text": "SYN → ACK → SYN-ACK"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["TCPの"],
-  "answerHints": ["SYN → SYN"],
-  "answerTexts": ["SYN → SYN-ACK → ACK"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 170,
+  "id": 147,
   "source": "想定",
   "type": "single",
   "question": "デフォルトゲートウェイを設定するipコマンドの記述として誤っているものはどれか。",
@@ -4630,7 +4009,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip net gateway 192.168.1.1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 171,
+  "id": 148,
   "source": "想定",
   "type": "single",
   "question": "デフォルトゲートウェイを設定するipコマンドの記述として正しいものはどれか。",
@@ -4657,7 +4036,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip route add default via 192.168.1.1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 172,
+  "id": 149,
   "source": "想定",
   "type": "single",
   "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
@@ -4684,7 +4063,7 @@ const QUESTIONS = [{
   "answerTexts": ["8ビット"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 173,
+  "id": 150,
   "source": "想定",
   "type": "single",
   "question": "/etc/hostsファイルの用途として正しいものはどれか。",
@@ -4711,7 +4090,7 @@ const QUESTIONS = [{
   "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 174,
+  "id": 151,
   "source": "想定",
   "type": "single",
   "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
@@ -4738,7 +4117,7 @@ const QUESTIONS = [{
   "answerTexts": ["-tlnp"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 175,
+  "id": 152,
   "source": "想定",
   "type": "single",
   "question": "/etc/resolv.confの役割として誤っているものはどれか。",
@@ -4765,88 +4144,7 @@ const QUESTIONS = [{
   "answerTexts": ["ネットワークインターフェースの設定"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 176,
-  "source": "想定",
-  "type": "single",
-  "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
-  "choices": [{
-    "label": "A",
-    "text": "32ビット"
-  }, {
-    "label": "B",
-    "text": "24ビット"
-  }, {
-    "label": "C",
-    "text": "8ビット"
-  }, {
-    "label": "D",
-    "text": "16ビット"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["IPアドレス"],
-  "answerHints": ["8"],
-  "answerTexts": ["8ビット"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 177,
-  "source": "想定",
-  "type": "single",
-  "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "SYN → SYN-ACK → ACK"
-  }, {
-    "label": "B",
-    "text": "SYN-ACK → SYN → ACK"
-  }, {
-    "label": "C",
-    "text": "SYN → ACK → SYN-ACK"
-  }, {
-    "label": "D",
-    "text": "ACK → SYN → SYN-ACK"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["TCPの"],
-  "answerHints": ["SYN → SYN"],
-  "answerTexts": ["SYN → SYN-ACK → ACK"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 178,
-  "source": "想定",
-  "type": "single",
-  "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
-  "choices": [{
-    "label": "A",
-    "text": "16ビット"
-  }, {
-    "label": "B",
-    "text": "24ビット"
-  }, {
-    "label": "C",
-    "text": "32ビット"
-  }, {
-    "label": "D",
-    "text": "8ビット"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["IPアドレス"],
-  "answerHints": ["8"],
-  "answerTexts": ["8ビット"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 179,
+  "id": 153,
   "source": "想定",
   "type": "single",
   "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
@@ -4873,7 +4171,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip addr show"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 180,
+  "id": 154,
   "source": "想定",
   "type": "single",
   "question": "/etc/resolv.confの役割として正しいものはどれか。",
@@ -4900,7 +4198,7 @@ const QUESTIONS = [{
   "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 181,
+  "id": 155,
   "source": "想定",
   "type": "single",
   "question": "/etc/resolv.confの役割として誤っているものはどれか。",
@@ -4927,7 +4225,7 @@ const QUESTIONS = [{
   "answerTexts": ["ホスト名とIPアドレスの静的マッピング"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 182,
+  "id": 156,
   "source": "想定",
   "type": "single",
   "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
@@ -4954,7 +4252,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip addr show"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 183,
+  "id": 157,
   "source": "想定",
   "type": "single",
   "question": "/etc/resolv.confの役割として正しいものはどれか。",
@@ -4981,115 +4279,7 @@ const QUESTIONS = [{
   "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 184,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/hostsファイルの用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ホスト名とIPアドレスの静的な対応を定義する"
-  }, {
-    "label": "B",
-    "text": "DNSサーバーのアドレスを設定する"
-  }, {
-    "label": "C",
-    "text": "ファイアウォールのルールを定義する"
-  }, {
-    "label": "D",
-    "text": "ネットワークインターフェースを設定する"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/hosts"],
-  "answerHints": ["ホスト"],
-  "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 185,
-  "source": "想定",
-  "type": "single",
-  "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip config all"
-  }, {
-    "label": "B",
-    "text": "ip interface list"
-  }, {
-    "label": "C",
-    "text": "ip net show"
-  }, {
-    "label": "D",
-    "text": "ip addr show"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ipコマンドで"],
-  "answerHints": ["ip addr"],
-  "answerTexts": ["ip addr show"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 186,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/hostsファイルの用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ネットワークインターフェースを設定する"
-  }, {
-    "label": "B",
-    "text": "DNSサーバーのアドレスを設定する"
-  }, {
-    "label": "C",
-    "text": "ファイアウォールのルールを定義する"
-  }, {
-    "label": "D",
-    "text": "ホスト名とIPアドレスの静的な対応を定義する"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/hosts"],
-  "answerHints": ["ホスト"],
-  "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 187,
-  "source": "想定",
-  "type": "single",
-  "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip interface list"
-  }, {
-    "label": "B",
-    "text": "ip config all"
-  }, {
-    "label": "C",
-    "text": "ip net show"
-  }, {
-    "label": "D",
-    "text": "ip addr show"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ipコマンドで"],
-  "answerHints": ["ip addr"],
-  "answerTexts": ["ip addr show"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 188,
+  "id": 158,
   "source": "想定",
   "type": "single",
   "question": "デフォルトゲートウェイを設定するipコマンドの記述として正しいものはどれか。",
@@ -5116,7 +4306,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip route add default via 192.168.1.1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 189,
+  "id": 159,
   "source": "想定",
   "type": "single",
   "question": "ポート番号443が使用するプロトコルはどれか。",
@@ -5143,7 +4333,7 @@ const QUESTIONS = [{
   "answerTexts": ["HTTPS"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 190,
+  "id": 160,
   "source": "想定",
   "type": "single",
   "question": "nmcliコマンドの用途として正しいものはどれか。",
@@ -5170,7 +4360,7 @@ const QUESTIONS = [{
   "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 191,
+  "id": 161,
   "source": "想定",
   "type": "single",
   "question": "nmcliコマンドの用途として誤っているものはどれか。",
@@ -5197,115 +4387,7 @@ const QUESTIONS = [{
   "answerTexts": ["パケットキャプチャを行う"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 192,
-  "source": "想定",
-  "type": "single",
-  "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-ulnp"
-  }, {
-    "label": "B",
-    "text": "-tlnp"
-  }, {
-    "label": "C",
-    "text": "-axnp"
-  }, {
-    "label": "D",
-    "text": "-alnp"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ssコマンド"],
-  "answerHints": ["-tlnp"],
-  "answerTexts": ["-tlnp"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 193,
-  "source": "想定",
-  "type": "single",
-  "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
-  "choices": [{
-    "label": "A",
-    "text": "32ビット"
-  }, {
-    "label": "B",
-    "text": "8ビット"
-  }, {
-    "label": "C",
-    "text": "24ビット"
-  }, {
-    "label": "D",
-    "text": "16ビット"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["IPアドレス"],
-  "answerHints": ["8"],
-  "answerTexts": ["8ビット"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 194,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/hostsファイルの用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ホスト名とIPアドレスの静的な対応を定義する"
-  }, {
-    "label": "B",
-    "text": "ファイアウォールのルールを定義する"
-  }, {
-    "label": "C",
-    "text": "DNSサーバーのアドレスを設定する"
-  }, {
-    "label": "D",
-    "text": "ネットワークインターフェースを設定する"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/hosts"],
-  "answerHints": ["ホスト"],
-  "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 195,
-  "source": "想定",
-  "type": "single",
-  "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip config all"
-  }, {
-    "label": "B",
-    "text": "ip net show"
-  }, {
-    "label": "C",
-    "text": "ip interface list"
-  }, {
-    "label": "D",
-    "text": "ip addr show"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ipコマンドで"],
-  "answerHints": ["ip addr"],
-  "answerTexts": ["ip addr show"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 196,
+  "id": 162,
   "source": "想定",
   "type": "single",
   "question": "nmcliコマンドの用途として誤っているものはどれか。",
@@ -5332,88 +4414,7 @@ const QUESTIONS = [{
   "answerTexts": ["DNSキャッシュをクリアする"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 197,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/resolv.confの役割として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ネットワークインターフェースの設定"
-  }, {
-    "label": "B",
-    "text": "DNSリゾルバの設定（参照するDNSサーバーの指定）"
-  }, {
-    "label": "C",
-    "text": "ルーティングテーブルの設定"
-  }, {
-    "label": "D",
-    "text": "ホスト名とIPアドレスの静的マッピング"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/resolv.confの役割として正しいも"],
-  "answerHints": ["DNS"],
-  "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 198,
-  "source": "想定",
-  "type": "single",
-  "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ACK → SYN → SYN-ACK"
-  }, {
-    "label": "B",
-    "text": "SYN → ACK → SYN-ACK"
-  }, {
-    "label": "C",
-    "text": "SYN → SYN-ACK → ACK"
-  }, {
-    "label": "D",
-    "text": "SYN-ACK → SYN → ACK"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["TCPの"],
-  "answerHints": ["SYN → SYN"],
-  "answerTexts": ["SYN → SYN-ACK → ACK"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 199,
-  "source": "想定",
-  "type": "single",
-  "question": "TCPの3ウェイハンドシェイクの正しい順序はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "SYN → ACK → SYN-ACK"
-  }, {
-    "label": "B",
-    "text": "SYN → SYN-ACK → ACK"
-  }, {
-    "label": "C",
-    "text": "SYN-ACK → SYN → ACK"
-  }, {
-    "label": "D",
-    "text": "ACK → SYN → SYN-ACK"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["TCPの"],
-  "answerHints": ["SYN → SYN"],
-  "answerTexts": ["SYN → SYN-ACK → ACK"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 200,
+  "id": 163,
   "source": "想定",
   "type": "single",
   "question": "nmcliコマンドの用途として正しいものはどれか。",
@@ -5440,61 +4441,7 @@ const QUESTIONS = [{
   "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 201,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/hostsファイルの用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ファイアウォールのルールを定義する"
-  }, {
-    "label": "B",
-    "text": "DNSサーバーのアドレスを設定する"
-  }, {
-    "label": "C",
-    "text": "ネットワークインターフェースを設定する"
-  }, {
-    "label": "D",
-    "text": "ホスト名とIPアドレスの静的な対応を定義する"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/hosts"],
-  "answerHints": ["ホスト"],
-  "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 202,
-  "source": "想定",
-  "type": "single",
-  "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip config all"
-  }, {
-    "label": "B",
-    "text": "ip interface list"
-  }, {
-    "label": "C",
-    "text": "ip net show"
-  }, {
-    "label": "D",
-    "text": "ip addr show"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ipコマンドで"],
-  "answerHints": ["ip addr"],
-  "answerTexts": ["ip addr show"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 203,
+  "id": 164,
   "source": "想定",
   "type": "single",
   "question": "nmcliコマンドの用途として正しいものはどれか。",
@@ -5521,7 +4468,7 @@ const QUESTIONS = [{
   "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 204,
+  "id": 165,
   "source": "想定",
   "type": "single",
   "question": "デフォルトゲートウェイを設定するipコマンドの記述として誤っているものはどれか。",
@@ -5548,88 +4495,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip default-route 192.168.1.1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 205,
-  "source": "想定",
-  "type": "single",
-  "question": "nmcliコマンドの用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "DNSキャッシュをクリアする"
-  }, {
-    "label": "B",
-    "text": "ネットワークの帯域幅を測定する"
-  }, {
-    "label": "C",
-    "text": "パケットキャプチャを行う"
-  }, {
-    "label": "D",
-    "text": "NetworkManagerをコマンドラインから操作する"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["nmcliコマンドの用途として正しいも"],
-  "answerHints": ["NetworkManager"],
-  "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 206,
-  "source": "想定",
-  "type": "single",
-  "question": "ipコマンドでネットワークインターフェースの情報を表示する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip interface list"
-  }, {
-    "label": "B",
-    "text": "ip config all"
-  }, {
-    "label": "C",
-    "text": "ip addr show"
-  }, {
-    "label": "D",
-    "text": "ip net show"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ipコマンドで"],
-  "answerHints": ["ip addr"],
-  "answerTexts": ["ip addr show"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 207,
-  "source": "想定",
-  "type": "single",
-  "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-ulnp"
-  }, {
-    "label": "B",
-    "text": "-alnp"
-  }, {
-    "label": "C",
-    "text": "-tlnp"
-  }, {
-    "label": "D",
-    "text": "-axnp"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ssコマンド"],
-  "answerHints": ["-tlnp"],
-  "answerTexts": ["-tlnp"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 208,
+  "id": 166,
   "source": "想定",
   "type": "single",
   "question": "ポート番号443が使用するプロトコルはどれか。",
@@ -5656,61 +4522,7 @@ const QUESTIONS = [{
   "answerTexts": ["HTTPS"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 209,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/resolv.confの役割として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ルーティングテーブルの設定"
-  }, {
-    "label": "B",
-    "text": "DNSリゾルバの設定（参照するDNSサーバーの指定）"
-  }, {
-    "label": "C",
-    "text": "ネットワークインターフェースの設定"
-  }, {
-    "label": "D",
-    "text": "ホスト名とIPアドレスの静的マッピング"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/resolv.confの役割として正しいも"],
-  "answerHints": ["DNS"],
-  "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 210,
-  "source": "想定",
-  "type": "single",
-  "question": "ポート番号443が使用するプロトコルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "FTP"
-  }, {
-    "label": "B",
-    "text": "HTTPS"
-  }, {
-    "label": "C",
-    "text": "HTTP"
-  }, {
-    "label": "D",
-    "text": "SSH"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ポート"],
-  "answerHints": ["HTTPS"],
-  "answerTexts": ["HTTPS"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 211,
+  "id": 167,
   "source": "想定",
   "type": "single",
   "question": "デフォルトゲートウェイを設定するipコマンドの記述として正しいものはどれか。",
@@ -5737,331 +4549,7 @@ const QUESTIONS = [{
   "answerTexts": ["ip route add default via 192.168.1.1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 212,
-  "source": "想定",
-  "type": "single",
-  "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-axnp"
-  }, {
-    "label": "B",
-    "text": "-ulnp"
-  }, {
-    "label": "C",
-    "text": "-tlnp"
-  }, {
-    "label": "D",
-    "text": "-alnp"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ssコマンド"],
-  "answerHints": ["-tlnp"],
-  "answerTexts": ["-tlnp"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 213,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/resolv.confの役割として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "DNSリゾルバの設定（参照するDNSサーバーの指定）"
-  }, {
-    "label": "B",
-    "text": "ネットワークインターフェースの設定"
-  }, {
-    "label": "C",
-    "text": "ルーティングテーブルの設定"
-  }, {
-    "label": "D",
-    "text": "ホスト名とIPアドレスの静的マッピング"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/resolv.confの役割として正しいも"],
-  "answerHints": ["DNS"],
-  "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 214,
-  "source": "想定",
-  "type": "single",
-  "question": "nmcliコマンドの用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "NetworkManagerをコマンドラインから操作する"
-  }, {
-    "label": "B",
-    "text": "ネットワークの帯域幅を測定する"
-  }, {
-    "label": "C",
-    "text": "DNSキャッシュをクリアする"
-  }, {
-    "label": "D",
-    "text": "パケットキャプチャを行う"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["nmcliコマンドの用途として正しいも"],
-  "answerHints": ["NetworkManager"],
-  "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 215,
-  "source": "想定",
-  "type": "single",
-  "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
-  "choices": [{
-    "label": "A",
-    "text": "16ビット"
-  }, {
-    "label": "B",
-    "text": "32ビット"
-  }, {
-    "label": "C",
-    "text": "24ビット"
-  }, {
-    "label": "D",
-    "text": "8ビット"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["IPアドレス"],
-  "answerHints": ["8"],
-  "answerTexts": ["8ビット"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 216,
-  "source": "想定",
-  "type": "single",
-  "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-tlnp"
-  }, {
-    "label": "B",
-    "text": "-ulnp"
-  }, {
-    "label": "C",
-    "text": "-axnp"
-  }, {
-    "label": "D",
-    "text": "-alnp"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ssコマンド"],
-  "answerHints": ["-tlnp"],
-  "answerTexts": ["-tlnp"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 217,
-  "source": "想定",
-  "type": "single",
-  "question": "ポート番号443が使用するプロトコルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "FTP"
-  }, {
-    "label": "B",
-    "text": "HTTP"
-  }, {
-    "label": "C",
-    "text": "HTTPS"
-  }, {
-    "label": "D",
-    "text": "SSH"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ポート"],
-  "answerHints": ["HTTPS"],
-  "answerTexts": ["HTTPS"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 218,
-  "source": "想定",
-  "type": "single",
-  "question": "IPアドレスとサブネットマスクの組み合わせ192.168.1.0/24において、ホスト部のビット数はいくつか。",
-  "choices": [{
-    "label": "A",
-    "text": "24ビット"
-  }, {
-    "label": "B",
-    "text": "8ビット"
-  }, {
-    "label": "C",
-    "text": "32ビット"
-  }, {
-    "label": "D",
-    "text": "16ビット"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["IPアドレス"],
-  "answerHints": ["8"],
-  "answerTexts": ["8ビット"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 219,
-  "source": "想定",
-  "type": "single",
-  "question": "ポート番号443が使用するプロトコルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "HTTPS"
-  }, {
-    "label": "B",
-    "text": "SSH"
-  }, {
-    "label": "C",
-    "text": "HTTP"
-  }, {
-    "label": "D",
-    "text": "FTP"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ポート"],
-  "answerHints": ["HTTPS"],
-  "answerTexts": ["HTTPS"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 220,
-  "source": "想定",
-  "type": "single",
-  "question": "デフォルトゲートウェイを設定するipコマンドの記述として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip gateway set 192.168.1.1"
-  }, {
-    "label": "B",
-    "text": "ip route add default via 192.168.1.1"
-  }, {
-    "label": "C",
-    "text": "ip default-route 192.168.1.1"
-  }, {
-    "label": "D",
-    "text": "ip net gateway 192.168.1.1"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["デフォルトゲートウェイを設定するipコマンドの記述として正しいも"],
-  "answerHints": ["ip route"],
-  "answerTexts": ["ip route add default via 192.168.1.1"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 221,
-  "source": "想定",
-  "type": "single",
-  "question": "ssコマンドで待ち受け中のTCPポートを表示するオプションの組み合わせはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-axnp"
-  }, {
-    "label": "B",
-    "text": "-tlnp"
-  }, {
-    "label": "C",
-    "text": "-ulnp"
-  }, {
-    "label": "D",
-    "text": "-alnp"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ssコマンド"],
-  "answerHints": ["-tlnp"],
-  "answerTexts": ["-tlnp"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 222,
-  "source": "想定",
-  "type": "single",
-  "question": "ポート番号443が使用するプロトコルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "SSH"
-  }, {
-    "label": "B",
-    "text": "HTTP"
-  }, {
-    "label": "C",
-    "text": "HTTPS"
-  }, {
-    "label": "D",
-    "text": "FTP"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ポート"],
-  "answerHints": ["HTTPS"],
-  "answerTexts": ["HTTPS"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 223,
-  "source": "想定",
-  "type": "single",
-  "question": "デフォルトゲートウェイを設定するipコマンドの記述として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip gateway set 192.168.1.1"
-  }, {
-    "label": "B",
-    "text": "ip net gateway 192.168.1.1"
-  }, {
-    "label": "C",
-    "text": "ip route add default via 192.168.1.1"
-  }, {
-    "label": "D",
-    "text": "ip default-route 192.168.1.1"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["デフォルトゲートウェイを設定するipコマンドの記述として正しいも"],
-  "answerHints": ["ip route"],
-  "answerTexts": ["ip route add default via 192.168.1.1"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 224,
+  "id": 168,
   "source": "模試102",
   "type": "multi",
   "question": "次のような sudo 設定の抜粋があるとします:\njane ANY=NOPASSWD: /bin/kill, /bin/id, PASSWD: /sbin/fdisk\n次の文のうち正しいものはどれですか?(3つ選択してください。)",
@@ -6091,7 +4579,7 @@ const QUESTIONS = [{
   "answerTexts": ["ジェーンはパスワードを指定した後、/sbin/fdisk を実行できます。", "ジェーンはパスワードを指定せずに /bin/kill を実行できます。", "ジェーンはパスワードを指定せずに /bin/id を実行できます。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 225,
+  "id": 169,
   "source": "模試102",
   "type": "single",
   "question": "SSH クライアントのデフォルトオプションが含まれている構成ファイルはどれですか?",
@@ -6121,7 +4609,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/ssh/ssh_config"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 226,
+  "id": 170,
   "source": "模試102",
   "type": "single",
   "question": "次のコマンドのうち、TCP ポートを開いたプロセスの PID を識別できるのはどれですか?",
@@ -6151,7 +4639,7 @@ const QUESTIONS = [{
   "answerTexts": ["lsof"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 227,
+  "id": 171,
   "source": "模試102",
   "type": "single",
   "question": "システムの構成に応じて、このホストで実行されているネットワークサービスを有効または無効にするために使用できるのは次のファイルのどれですか。",
@@ -6181,7 +4669,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/xinetd.conf"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 228,
+  "id": 172,
   "source": "模試102",
   "type": "single",
   "question": "SSH を使用してリモートマシンにログインするときに自動認証に使用される既存の SSH キーをプリロードして管理するコマンドはどれですか。",
@@ -6211,7 +4699,7 @@ const QUESTIONS = [{
   "answerTexts": ["ssh-agent"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 229,
+  "id": 173,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nssh コマンドのどのパラメータが、ログイン試行に使用される秘密鍵の場所を指定しますか?(値やパラメータを指定せずにオプション名のみを指定します。)",
@@ -6226,7 +4714,7 @@ const QUESTIONS = [{
   "answerTexts": ["-i"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 230,
+  "id": 174,
   "source": "模試102",
   "type": "single",
   "question": "ユーザーが対話型ログインセッションを取得できないようにする手順はどれですか。",
@@ -6256,7 +4744,7 @@ const QUESTIONS = [{
   "answerTexts": ["ユーザー名を指定して chsh -s /bin/false コマンドを実行します。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 231,
+  "id": 175,
   "source": "模試102",
   "type": "fill",
   "question": "空白を埋めてください。\nxinetd サービスの設定ファイルはどのディレクトリに保存されますか?(ディレクトリへのフルパスを指定します。)",
@@ -6271,7 +4759,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/xinetd.d/"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 232,
+  "id": 176,
   "source": "模試102",
   "type": "multi",
   "question": "公開 SSH キーと秘密 SSH キーに関して正しいのはどれですか?(2つ選択してください。)",
@@ -6301,7 +4789,7 @@ const QUESTIONS = [{
   "answerTexts": ["秘密鍵は誰にも明かしてはいけません。", "秘密鍵の機密性を維持するために、SSH キーペアはその所有者によって作成される必要があります。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 233,
+  "id": 177,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\nどのファイルが存在すると、ルート以外のすべてのユーザーがシステムにログインできなくなるのでしょうか?(パスを含むファイルの完全な名前を指定してください。)",
@@ -6316,7 +4804,7 @@ const QUESTIONS = [{
   "answerTexts": ["/etc/nologin"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 234,
+  "id": 178,
   "source": "模試102",
   "type": "single",
   "question": "TCP ラッパーの目的は何ですか?",
@@ -6346,7 +4834,7 @@ const QUESTIONS = [{
   "answerTexts": ["ネットワークサービスへのアクセスを制限します。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 235,
+  "id": 179,
   "source": "模試102",
   "type": "single",
   "question": "ユーザーが使用できるメモリの量を制限するために使用できるコマンドはどれですか?",
@@ -6376,7 +4864,7 @@ const QUESTIONS = [{
   "answerTexts": ["ulimit"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 236,
+  "id": 180,
   "source": "模試102",
   "type": "single",
   "question": "プログラムがクラッシュしたときにユーザー用に作成されるコアファイルのサイズに制限を設定するために使用されるコマンドはどれですか。",
@@ -6406,7 +4894,7 @@ const QUESTIONS = [{
   "answerTexts": ["ulimit"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 237,
+  "id": 181,
   "source": "模試102",
   "type": "single",
   "question": "特定のホストにサービスへのアクセスを許可するように TCP ラッパー構成を編集した後、これらの変更はいつ有効になりますか?",
@@ -6436,7 +4924,7 @@ const QUESTIONS = [{
   "answerTexts": ["新しい構成は、すべての新しい接続に対して直ちに有効になります。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 238,
+  "id": 182,
   "source": "模試102",
   "type": "single",
   "question": "次のコマンドのうち、SetUID ビットが設定されている、ルートが所有するすべてのファイルを検索するものはどれですか。",
@@ -6466,7 +4954,7 @@ const QUESTIONS = [{
   "answerTexts": ["find / -user root -perm -4000"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 239,
+  "id": 183,
   "source": "模試102",
   "type": "single",
   "question": "SSH ホストキーの目的は何ですか?",
@@ -6496,7 +4984,7 @@ const QUESTIONS = [{
   "answerTexts": ["接続する SSH クライアントにサーバーの ID 情報を提供します。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 240,
+  "id": 184,
   "source": "模試102",
   "type": "fill",
   "question": "空欄を埋めてください。\n実行中の ssh-agent インスタンスに OpenSSH 秘密鍵を追加するにはどのコマンドを使用しますか?(パスなしでコマンド名のみを指定します。)",
@@ -6511,7 +4999,7 @@ const QUESTIONS = [{
   "answerTexts": ["ssh-add"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 241,
+  "id": 185,
   "source": "模試102",
   "type": "single",
   "question": "chage コマンドを使用すると、ユーザーアカウントに関連するどのような情報が変更されますか?",
@@ -6541,7 +5029,7 @@ const QUESTIONS = [{
   "answerTexts": ["パスワードの有効期限情報"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 242,
+  "id": 186,
   "source": "模試102",
   "type": "single",
   "question": "ssh は SSH エージェントと対話するためにどのメカニズムを使用しますか?",
@@ -6571,7 +5059,7 @@ const QUESTIONS = [{
   "answerTexts": ["SSH_AUTH_SOCK などの環境変数を評価します。"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 243,
+  "id": 187,
   "source": "想定",
   "type": "single",
   "question": "findコマンドでSUIDが設定されたファイルを検索する正しい記述はどれか。",
@@ -6598,7 +5086,7 @@ const QUESTIONS = [{
   "answerTexts": ["find / -perm -4000"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 244,
+  "id": 188,
   "source": "想定",
   "type": "single",
   "question": "sshd_configでrootのSSHログインを禁止する設定はどれか。",
@@ -6625,7 +5113,7 @@ const QUESTIONS = [{
   "answerTexts": ["PermitRootLogin no"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 245,
+  "id": 189,
   "source": "想定",
   "type": "single",
   "question": "iptablesでINPUTチェインのデフォルトポリシーをDROPに設定するコマンドはどれか。",
@@ -6652,7 +5140,7 @@ const QUESTIONS = [{
   "answerTexts": ["iptables -P INPUT DROP"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 246,
+  "id": 190,
   "source": "想定",
   "type": "single",
   "question": "GPG（GnuPG）の用途として正しいものはどれか。",
@@ -6679,7 +5167,7 @@ const QUESTIONS = [{
   "answerTexts": ["データの暗号化とデジタル署名"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 247,
+  "id": 191,
   "source": "想定",
   "type": "single",
   "question": "passwdコマンドでユーザーアカウントをロックするオプションはどれか。",
@@ -6706,7 +5194,7 @@ const QUESTIONS = [{
   "answerTexts": ["-l"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 248,
+  "id": 192,
   "source": "想定",
   "type": "single",
   "question": "iptablesでINPUTチェインのデフォルトポリシーをDROPに設定するコマンドはどれか。",
@@ -6733,7 +5221,7 @@ const QUESTIONS = [{
   "answerTexts": ["iptables -P INPUT DROP"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 249,
+  "id": 193,
   "source": "想定",
   "type": "single",
   "question": "ファイルの拡張属性でイミュータブル（変更不可）に設定するコマンドはどれか。",
@@ -6760,7 +5248,7 @@ const QUESTIONS = [{
   "answerTexts": ["chattr +i ファイル名"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 250,
+  "id": 194,
   "source": "想定",
   "type": "single",
   "question": "suコマンドとsudoコマンドの違いとして正しいものはどれか。",
@@ -6787,7 +5275,7 @@ const QUESTIONS = [{
   "answerTexts": ["suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 251,
+  "id": 195,
   "source": "想定",
   "type": "single",
   "question": "ファイルの拡張属性でイミュータブル（変更不可）に設定するコマンドはどれか。",
@@ -6814,7 +5302,7 @@ const QUESTIONS = [{
   "answerTexts": ["chattr +i ファイル名"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 252,
+  "id": 196,
   "source": "想定",
   "type": "single",
   "question": "suコマンドとsudoコマンドの違いとして正しいものはどれか。",
@@ -6841,7 +5329,7 @@ const QUESTIONS = [{
   "answerTexts": ["suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 253,
+  "id": 197,
   "source": "想定",
   "type": "single",
   "question": "findコマンドでSUIDが設定されたファイルを検索する正しい記述はどれか。",
@@ -6868,7 +5356,7 @@ const QUESTIONS = [{
   "answerTexts": ["find / -perm -4000"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 254,
+  "id": 198,
   "source": "想定",
   "type": "single",
   "question": "ファイルの拡張属性でイミュータブル（変更不可）に設定するコマンドはどれか。",
@@ -6895,7 +5383,7 @@ const QUESTIONS = [{
   "answerTexts": ["chattr +i ファイル名"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 255,
+  "id": 199,
   "source": "想定",
   "type": "single",
   "question": "GPG（GnuPG）の用途として正しいものはどれか。",
@@ -6922,7 +5410,7 @@ const QUESTIONS = [{
   "answerTexts": ["データの暗号化とデジタル署名"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 256,
+  "id": 200,
   "source": "想定",
   "type": "single",
   "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
@@ -6949,7 +5437,7 @@ const QUESTIONS = [{
   "answerTexts": ["~/.ssh/authorized_keys"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 257,
+  "id": 201,
   "source": "想定",
   "type": "single",
   "question": "findコマンドでSUIDが設定されたファイルを検索する正しい記述はどれか。",
@@ -6976,7 +5464,7 @@ const QUESTIONS = [{
   "answerTexts": ["find / -perm -4000"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 258,
+  "id": 202,
   "source": "想定",
   "type": "single",
   "question": "sshd_configでrootのSSHログインを禁止する設定はどれか。",
@@ -7003,7 +5491,7 @@ const QUESTIONS = [{
   "answerTexts": ["PermitRootLogin no"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 259,
+  "id": 203,
   "source": "想定",
   "type": "single",
   "question": "passwdコマンドでユーザーアカウントをロックするオプションはどれか。",
@@ -7030,7 +5518,7 @@ const QUESTIONS = [{
   "answerTexts": ["-l"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 260,
+  "id": 204,
   "source": "想定",
   "type": "single",
   "question": "sshd_configでrootのSSHログインを禁止する設定はどれか。",
@@ -7057,7 +5545,7 @@ const QUESTIONS = [{
   "answerTexts": ["PermitRootLogin no"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 261,
+  "id": 205,
   "source": "想定",
   "type": "single",
   "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
@@ -7084,7 +5572,7 @@ const QUESTIONS = [{
   "answerTexts": ["~/.ssh/authorized_keys"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 262,
+  "id": 206,
   "source": "想定",
   "type": "single",
   "question": "iptablesでINPUTチェインのデフォルトポリシーをDROPに設定するコマンドはどれか。",
@@ -7111,7 +5599,7 @@ const QUESTIONS = [{
   "answerTexts": ["iptables -P INPUT DROP"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 263,
+  "id": 207,
   "source": "想定",
   "type": "single",
   "question": "GPG（GnuPG）の用途として誤っているものはどれか。",
@@ -7138,34 +5626,7 @@ const QUESTIONS = [{
   "answerTexts": ["パスワードのハッシュ化"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 264,
-  "source": "想定",
-  "type": "single",
-  "question": "ファイルの拡張属性でイミュータブル（変更不可）に設定するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "chown root ファイル名"
-  }, {
-    "label": "B",
-    "text": "chattr +i ファイル名"
-  }, {
-    "label": "C",
-    "text": "setfacl -m u::--- ファイル名"
-  }, {
-    "label": "D",
-    "text": "chmod 000 ファイル名"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ファイルの"],
-  "answerHints": ["chattr"],
-  "answerTexts": ["chattr +i ファイル名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 265,
+  "id": 208,
   "source": "想定",
   "type": "single",
   "question": "passwdコマンドでユーザーアカウントをロックするオプションはどれか。",
@@ -7192,7 +5653,7 @@ const QUESTIONS = [{
   "answerTexts": ["-l"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 266,
+  "id": 209,
   "source": "想定",
   "type": "single",
   "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
@@ -7219,61 +5680,7 @@ const QUESTIONS = [{
   "answerTexts": ["~/.ssh/authorized_keys"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 267,
-  "source": "想定",
-  "type": "single",
-  "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "/etc/ssh/ssh_config"
-  }, {
-    "label": "B",
-    "text": "~/.ssh/known_hosts"
-  }, {
-    "label": "C",
-    "text": "~/.ssh/authorized_keys"
-  }, {
-    "label": "D",
-    "text": "~/.ssh/id_rsa.pub"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["SSH公開鍵認証で"],
-  "answerHints": ["~/.ssh/authorized_keys"],
-  "answerTexts": ["~/.ssh/authorized_keys"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 268,
-  "source": "想定",
-  "type": "single",
-  "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "~/.ssh/authorized_keys"
-  }, {
-    "label": "B",
-    "text": "~/.ssh/id_rsa.pub"
-  }, {
-    "label": "C",
-    "text": "/etc/ssh/ssh_config"
-  }, {
-    "label": "D",
-    "text": "~/.ssh/known_hosts"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["SSH公開鍵認証で"],
-  "answerHints": ["~/.ssh/authorized_keys"],
-  "answerTexts": ["~/.ssh/authorized_keys"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 269,
+  "id": 210,
   "source": "想定",
   "type": "single",
   "question": "suコマンドとsudoコマンドの違いとして正しいものはどれか。",
@@ -7300,88 +5707,7 @@ const QUESTIONS = [{
   "answerTexts": ["suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 270,
-  "source": "想定",
-  "type": "single",
-  "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "~/.ssh/known_hosts"
-  }, {
-    "label": "B",
-    "text": "~/.ssh/authorized_keys"
-  }, {
-    "label": "C",
-    "text": "/etc/ssh/ssh_config"
-  }, {
-    "label": "D",
-    "text": "~/.ssh/id_rsa.pub"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["SSH公開鍵認証で"],
-  "answerHints": ["~/.ssh/authorized_keys"],
-  "answerTexts": ["~/.ssh/authorized_keys"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 271,
-  "source": "想定",
-  "type": "single",
-  "question": "passwdコマンドでユーザーアカウントをロックするオプションはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-u"
-  }, {
-    "label": "B",
-    "text": "-e"
-  }, {
-    "label": "C",
-    "text": "-l"
-  }, {
-    "label": "D",
-    "text": "-d"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["passwd"],
-  "answerHints": ["-l"],
-  "answerTexts": ["-l"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 272,
-  "source": "想定",
-  "type": "single",
-  "question": "suコマンドとsudoコマンドの違いとして正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "suはリモート接続用、sudoはローカル接続用のコマンドである"
-  }, {
-    "label": "B",
-    "text": "suとsudoは完全に同じ機能を持つ"
-  }, {
-    "label": "C",
-    "text": "suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"
-  }, {
-    "label": "D",
-    "text": "sudoはユーザーを切り替え、suは管理者権限でコマンドを実行する"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["su"],
-  "answerHints": ["suはユーザー"],
-  "answerTexts": ["suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 273,
+  "id": 211,
   "source": "想定",
   "type": "single",
   "question": "GPG（GnuPG）の用途として正しいものはどれか。",
@@ -7406,546 +5732,6 @@ const QUESTIONS = [{
   "answerKeys": ["GPG（GnuPG）の用途として正しいも"],
   "answerHints": ["データ"],
   "answerTexts": ["データの暗号化とデジタル署名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 274,
-  "source": "想定",
-  "type": "single",
-  "question": "ファイルの拡張属性でイミュータブル（変更不可）に設定するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "chmod 000 ファイル名"
-  }, {
-    "label": "B",
-    "text": "chattr +i ファイル名"
-  }, {
-    "label": "C",
-    "text": "chown root ファイル名"
-  }, {
-    "label": "D",
-    "text": "setfacl -m u::--- ファイル名"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ファイルの"],
-  "answerHints": ["chattr"],
-  "answerTexts": ["chattr +i ファイル名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 275,
-  "source": "想定",
-  "type": "single",
-  "question": "suコマンドとsudoコマンドの違いとして正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "sudoはユーザーを切り替え、suは管理者権限でコマンドを実行する"
-  }, {
-    "label": "B",
-    "text": "suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"
-  }, {
-    "label": "C",
-    "text": "suはリモート接続用、sudoはローカル接続用のコマンドである"
-  }, {
-    "label": "D",
-    "text": "suとsudoは完全に同じ機能を持つ"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["su"],
-  "answerHints": ["suはユーザー"],
-  "answerTexts": ["suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 276,
-  "source": "想定",
-  "type": "single",
-  "question": "passwdコマンドでユーザーアカウントをロックするオプションはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-d"
-  }, {
-    "label": "B",
-    "text": "-u"
-  }, {
-    "label": "C",
-    "text": "-e"
-  }, {
-    "label": "D",
-    "text": "-l"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["passwd"],
-  "answerHints": ["-l"],
-  "answerTexts": ["-l"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 277,
-  "source": "想定",
-  "type": "single",
-  "question": "ファイルの拡張属性でイミュータブル（変更不可）に設定するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "chown root ファイル名"
-  }, {
-    "label": "B",
-    "text": "chmod 000 ファイル名"
-  }, {
-    "label": "C",
-    "text": "setfacl -m u::--- ファイル名"
-  }, {
-    "label": "D",
-    "text": "chattr +i ファイル名"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["ファイルの"],
-  "answerHints": ["chattr"],
-  "answerTexts": ["chattr +i ファイル名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 278,
-  "source": "想定",
-  "type": "single",
-  "question": "passwdコマンドでユーザーアカウントをロックするオプションはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "-u"
-  }, {
-    "label": "B",
-    "text": "-e"
-  }, {
-    "label": "C",
-    "text": "-d"
-  }, {
-    "label": "D",
-    "text": "-l"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["passwd"],
-  "answerHints": ["-l"],
-  "answerTexts": ["-l"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 279,
-  "source": "想定",
-  "type": "single",
-  "question": "sshd_configでrootのSSHログインを禁止する設定はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "AllowRoot false"
-  }, {
-    "label": "B",
-    "text": "DenyRoot yes"
-  }, {
-    "label": "C",
-    "text": "PermitRootLogin no"
-  }, {
-    "label": "D",
-    "text": "RootLogin disable"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["sshd_config"],
-  "answerHints": ["PermitRootLogin"],
-  "answerTexts": ["PermitRootLogin no"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 280,
-  "source": "想定",
-  "type": "single",
-  "question": "findコマンドでSUIDが設定されたファイルを検索する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "find / -perm -2000"
-  }, {
-    "label": "B",
-    "text": "find / -perm -0777"
-  }, {
-    "label": "C",
-    "text": "find / -perm -1000"
-  }, {
-    "label": "D",
-    "text": "find / -perm -4000"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["find"],
-  "answerHints": ["find / -perm -4000"],
-  "answerTexts": ["find / -perm -4000"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 281,
-  "source": "想定",
-  "type": "single",
-  "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "/etc/ssh/ssh_config"
-  }, {
-    "label": "B",
-    "text": "~/.ssh/known_hosts"
-  }, {
-    "label": "C",
-    "text": "~/.ssh/authorized_keys"
-  }, {
-    "label": "D",
-    "text": "~/.ssh/id_rsa.pub"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["SSH公開鍵認証で"],
-  "answerHints": ["~/.ssh/authorized_keys"],
-  "answerTexts": ["~/.ssh/authorized_keys"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 282,
-  "source": "想定",
-  "type": "single",
-  "question": "iptablesでINPUTチェインのデフォルトポリシーをDROPに設定するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "iptables -D INPUT DROP"
-  }, {
-    "label": "B",
-    "text": "iptables -I INPUT DROP"
-  }, {
-    "label": "C",
-    "text": "iptables -A INPUT DROP"
-  }, {
-    "label": "D",
-    "text": "iptables -P INPUT DROP"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["iptables"],
-  "answerHints": ["iptables -P"],
-  "answerTexts": ["iptables -P INPUT DROP"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 283,
-  "source": "想定",
-  "type": "single",
-  "question": "iptablesでINPUTチェインのデフォルトポリシーをDROPに設定するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "iptables -P INPUT DROP"
-  }, {
-    "label": "B",
-    "text": "iptables -A INPUT DROP"
-  }, {
-    "label": "C",
-    "text": "iptables -I INPUT DROP"
-  }, {
-    "label": "D",
-    "text": "iptables -D INPUT DROP"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["iptables"],
-  "answerHints": ["iptables -P"],
-  "answerTexts": ["iptables -P INPUT DROP"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 284,
-  "source": "想定",
-  "type": "single",
-  "question": "findコマンドでSUIDが設定されたファイルを検索する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "find / -perm -4000"
-  }, {
-    "label": "B",
-    "text": "find / -perm -1000"
-  }, {
-    "label": "C",
-    "text": "find / -perm -0777"
-  }, {
-    "label": "D",
-    "text": "find / -perm -2000"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["find"],
-  "answerHints": ["find / -perm -4000"],
-  "answerTexts": ["find / -perm -4000"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 285,
-  "source": "想定",
-  "type": "single",
-  "question": "GPG（GnuPG）の用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ネットワークトラフィックの暗号化"
-  }, {
-    "label": "B",
-    "text": "データの暗号化とデジタル署名"
-  }, {
-    "label": "C",
-    "text": "ファイルシステムの暗号化"
-  }, {
-    "label": "D",
-    "text": "パスワードのハッシュ化"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["GPG（GnuPG）の用途として正しいも"],
-  "answerHints": ["データ"],
-  "answerTexts": ["データの暗号化とデジタル署名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 286,
-  "source": "想定",
-  "type": "single",
-  "question": "SSH公開鍵認証でクライアントの公開鍵を配置するサーバー側のファイルはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "~/.ssh/authorized_keys"
-  }, {
-    "label": "B",
-    "text": "~/.ssh/id_rsa.pub"
-  }, {
-    "label": "C",
-    "text": "/etc/ssh/ssh_config"
-  }, {
-    "label": "D",
-    "text": "~/.ssh/known_hosts"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["SSH公開鍵認証で"],
-  "answerHints": ["~/.ssh/authorized_keys"],
-  "answerTexts": ["~/.ssh/authorized_keys"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 287,
-  "source": "想定",
-  "type": "single",
-  "question": "suコマンドとsudoコマンドの違いとして正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "suとsudoは完全に同じ機能を持つ"
-  }, {
-    "label": "B",
-    "text": "suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"
-  }, {
-    "label": "C",
-    "text": "sudoはユーザーを切り替え、suは管理者権限でコマンドを実行する"
-  }, {
-    "label": "D",
-    "text": "suはリモート接続用、sudoはローカル接続用のコマンドである"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["su"],
-  "answerHints": ["suはユーザー"],
-  "answerTexts": ["suはユーザーを切り替え、sudoは現在のユーザーのまま特定のコマンドを管理者権限で実行する"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 288,
-  "source": "想定",
-  "type": "single",
-  "question": "GPG（GnuPG）の用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "パスワードのハッシュ化"
-  }, {
-    "label": "B",
-    "text": "ネットワークトラフィックの暗号化"
-  }, {
-    "label": "C",
-    "text": "ファイルシステムの暗号化"
-  }, {
-    "label": "D",
-    "text": "データの暗号化とデジタル署名"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["GPG（GnuPG）の用途として正しいも"],
-  "answerHints": ["データ"],
-  "answerTexts": ["データの暗号化とデジタル署名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 289,
-  "source": "想定",
-  "type": "single",
-  "question": "GPG（GnuPG）の用途として正しいものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "データの暗号化とデジタル署名"
-  }, {
-    "label": "B",
-    "text": "パスワードのハッシュ化"
-  }, {
-    "label": "C",
-    "text": "ネットワークトラフィックの暗号化"
-  }, {
-    "label": "D",
-    "text": "ファイルシステムの暗号化"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["GPG（GnuPG）の用途として正しいも"],
-  "answerHints": ["データ"],
-  "answerTexts": ["データの暗号化とデジタル署名"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 290,
-  "source": "想定",
-  "type": "single",
-  "question": "findコマンドでSUIDが設定されたファイルを検索する正しい記述はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "find / -perm -0777"
-  }, {
-    "label": "B",
-    "text": "find / -perm -2000"
-  }, {
-    "label": "C",
-    "text": "find / -perm -1000"
-  }, {
-    "label": "D",
-    "text": "find / -perm -4000"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["find"],
-  "answerHints": ["find / -perm -4000"],
-  "answerTexts": ["find / -perm -4000"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 291,
-  "source": "想定",
-  "type": "single",
-  "question": "sshd_configでrootのSSHログインを禁止する設定はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "AllowRoot false"
-  }, {
-    "label": "B",
-    "text": "PermitRootLogin no"
-  }, {
-    "label": "C",
-    "text": "DenyRoot yes"
-  }, {
-    "label": "D",
-    "text": "RootLogin disable"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["sshd_config"],
-  "answerHints": ["PermitRootLogin"],
-  "answerTexts": ["PermitRootLogin no"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 292,
-  "source": "想定",
-  "type": "single",
-  "question": "sshd_configでrootのSSHログインを禁止する設定はどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "PermitRootLogin no"
-  }, {
-    "label": "B",
-    "text": "DenyRoot yes"
-  }, {
-    "label": "C",
-    "text": "AllowRoot false"
-  }, {
-    "label": "D",
-    "text": "RootLogin disable"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["sshd_config"],
-  "answerHints": ["PermitRootLogin"],
-  "answerTexts": ["PermitRootLogin no"],
-  "chap": "第12章 セキュリティ"
-}, {
-  "id": 293,
-  "source": "想定",
-  "type": "single",
-  "question": "iptablesでINPUTチェインのデフォルトポリシーをDROPに設定するコマンドはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "iptables -P INPUT DROP"
-  }, {
-    "label": "B",
-    "text": "iptables -D INPUT DROP"
-  }, {
-    "label": "C",
-    "text": "iptables -I INPUT DROP"
-  }, {
-    "label": "D",
-    "text": "iptables -A INPUT DROP"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["iptables"],
-  "answerHints": ["iptables -P"],
-  "answerTexts": ["iptables -P INPUT DROP"],
   "chap": "第12章 セキュリティ"
 }];
 
@@ -8227,7 +6013,7 @@ const EXAM_GOLD = 50; // 金バッジライン（豪華演出）
 const EXAM_SLOTS = 5; // 修了バッジのコレクション枠
 const RANDOM_BLOCK_N = 20; // ランダム演習（復習用）: 選んだブロックからランダム出題する固定数
 // 8ブロックの問数（章順フラット319問を先頭から区切る）。奇数=イベント50 / 偶数=自習30,29。
-const BLOCK_SIZES = [50, 30, 50, 30, 50, 30, 55];
+const BLOCK_SIZES = [50, 30, 50, 30, 51];
 
 // 章ラベル("第N章 タイトル")から章番号を取り出す（フラット配列の章順ソートに使用）
 const chapNo = c => {
