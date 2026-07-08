@@ -6766,7 +6766,7 @@ function App() {
         color: "#c2cad8",
         fontWeight: 700
       }
-    }, "\u51688\u500B\u306E\u30D0\u30C3\u30B8\u3092\u96C6\u3081\u305F\u3089\u3001\u6E96\u5099\u5B8C\u4E86\uFF01")), /*#__PURE__*/React.createElement("div", {
+    }, "\u5168", sections.length, "\u500B\u306E\u30D0\u30C3\u30B8\u3092\u96C6\u3081\u305F\u3089\u3001\u6E96\u5099\u5B8C\u4E86\uFF01")), /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
         flexDirection: "column",
