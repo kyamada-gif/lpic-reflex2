@@ -3867,14 +3867,14 @@ const QUESTIONS = [{
     "label": "E",
     "text": "WIFIoI は無効な Wi-Fi デバイスであるため、NetworkManager はエラーを返します。"
   }],
-  "answer": ["D"],
+  "answer": ["C"],
   "selectCount": 1,
   "identifyHint": "",
   "decisionKey": "",
   "mnemonic": "",
   "answerKeys": ["次のコマンドについて"],
-  "answerHints": ["NetworkManager は、接続"],
-  "answerTexts": ["NetworkManager は、接続 WIFIoI が存在しない場合はエラーを返します。"],
+  "answerHints": ["NetworkManager は新しい"],
+  "answerTexts": ["NetworkManager は新しい WiFi 接続 WIFIoI を作成し、アクティブ化します。"],
   "chap": "第11章 ネットワークの基礎"
 }, {
   "id": 144,
