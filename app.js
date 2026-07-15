@@ -1651,7 +1651,7 @@ const QUESTIONS = [{
     "text": "timectl list"
   }, {
     "label": "C",
-    "text": "systemctl -t(原文判読困難)"
+    "text": "systemctl show-timers"
   }, {
     "label": "D",
     "text": "systemctl list-timers"
