@@ -574,33 +574,6 @@ const QUESTIONS = [{
   "answerTexts": ["$?"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 21,
-  "source": "想定",
-  "type": "single",
-  "question": "sourceコマンド（または . ）の機能として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "現在のシェル環境でスクリプトを実行する"
-  }, {
-    "label": "B",
-    "text": "スクリプトのパーミッションを変更する"
-  }, {
-    "label": "C",
-    "text": "新しいサブシェルでスクリプトを実行する"
-  }, {
-    "label": "D",
-    "text": "スクリプトをバックグラウンドで実行する"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["sourceコマンド（または . ）の機能として誤ってい"],
-  "answerHints": ["スクリプトを"],
-  "answerTexts": ["スクリプトをバックグラウンドで実行する"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
   "id": 22,
   "source": "想定",
   "type": "single",
@@ -979,33 +952,6 @@ const QUESTIONS = [{
   "answerTexts": ["#!/bin/bash"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
-  "id": 36,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトの関数定義として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "function_name() { コマンド; }"
-  }, {
-    "label": "B",
-    "text": "func function_name { コマンド }"
-  }, {
-    "label": "C",
-    "text": "def function_name(): コマンド"
-  }, {
-    "label": "D",
-    "text": "define function_name() コマンド end"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの関数定義として誤ってい"],
-  "answerHints": ["define"],
-  "answerTexts": ["define function_name() コマンド end"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
   "id": 37,
   "source": "想定",
   "type": "single",
@@ -1085,87 +1031,6 @@ const QUESTIONS = [{
   "answerKeys": ["環境変数を"],
   "answerHints": ["export"],
   "answerTexts": ["export"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 40,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトの1行目に記述するシバン（shebang）として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "#!/bin/bash"
-  }, {
-    "label": "B",
-    "text": "##/bin/bash"
-  }, {
-    "label": "C",
-    "text": "!#/bin/bash"
-  }, {
-    "label": "D",
-    "text": "#/bin/bash"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの1行目に記述するシバン（shebang）として誤ってい"],
-  "answerHints": ["#/bin"],
-  "answerTexts": ["#/bin/bash"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 41,
-  "source": "想定",
-  "type": "single",
-  "question": "Bashスクリプトの1行目に記述するシバン（shebang）として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "#!/bin/bash"
-  }, {
-    "label": "B",
-    "text": "#/bin/bash"
-  }, {
-    "label": "C",
-    "text": "##/bin/bash"
-  }, {
-    "label": "D",
-    "text": "!#/bin/bash"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["Bashスクリプトの1行目に記述するシバン（shebang）として誤ってい"],
-  "answerHints": ["##"],
-  "answerTexts": ["##/bin/bash"],
-  "chap": "第7章 シェルとシェルスクリプト"
-}, {
-  "id": 42,
-  "source": "想定",
-  "type": "single",
-  "question": "sourceコマンド（または . ）の機能として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "スクリプトをバックグラウンドで実行する"
-  }, {
-    "label": "B",
-    "text": "現在のシェル環境でスクリプトを実行する"
-  }, {
-    "label": "C",
-    "text": "新しいサブシェルでスクリプトを実行する"
-  }, {
-    "label": "D",
-    "text": "スクリプトのパーミッションを変更する"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["sourceコマンド（または . ）の機能として誤ってい"],
-  "answerHints": ["スクリプトの"],
-  "answerTexts": ["スクリプトのパーミッションを変更する"],
   "chap": "第7章 シェルとシェルスクリプト"
 }, {
   "id": 43,
@@ -2176,60 +2041,6 @@ const QUESTIONS = [{
   "answerTexts": ["export LC_MESSAGES=\"pt\""],
   "chap": "第9章 管理タスク"
 }, {
-  "id": 79,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/shadowファイルの説明として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ユーザーのホームディレクトリが定義される"
-  }, {
-    "label": "B",
-    "text": "グループメンバーシップが記録される"
-  }, {
-    "label": "C",
-    "text": "ハッシュ化されたユーザーパスワードが格納される"
-  }, {
-    "label": "D",
-    "text": "ユーザーのログイン履歴が記録される"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/shadowファイルの説明として誤ってい"],
-  "answerHints": ["ユーザーのホームディレクトリ"],
-  "answerTexts": ["ユーザーのホームディレクトリが定義される"],
-  "chap": "第9章 管理タスク"
-}, {
-  "id": 80,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/shadowファイルの説明として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "グループメンバーシップが記録される"
-  }, {
-    "label": "B",
-    "text": "ユーザーのログイン履歴が記録される"
-  }, {
-    "label": "C",
-    "text": "ハッシュ化されたユーザーパスワードが格納される"
-  }, {
-    "label": "D",
-    "text": "ユーザーのホームディレクトリが定義される"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/shadowファイルの説明として誤ってい"],
-  "answerHints": ["ユーザーのログイン"],
-  "answerTexts": ["ユーザーのログイン履歴が記録される"],
-  "chap": "第9章 管理タスク"
-}, {
   "id": 81,
   "source": "想定",
   "type": "single",
@@ -2309,33 +2120,6 @@ const QUESTIONS = [{
   "answerKeys": ["/etc/shadowファイルの説明として正しいも"],
   "answerHints": ["ハッシュ"],
   "answerTexts": ["ハッシュ化されたユーザーパスワードが格納される"],
-  "chap": "第9章 管理タスク"
-}, {
-  "id": 84,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/shadowファイルの説明として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ハッシュ化されたユーザーパスワードが格納される"
-  }, {
-    "label": "B",
-    "text": "グループメンバーシップが記録される"
-  }, {
-    "label": "C",
-    "text": "ユーザーのログイン履歴が記録される"
-  }, {
-    "label": "D",
-    "text": "ユーザーのホームディレクトリが定義される"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/shadowファイルの説明として誤ってい"],
-  "answerHints": ["グループメンバーシップ"],
-  "answerTexts": ["グループメンバーシップが記録される"],
   "chap": "第9章 管理タスク"
 }, {
   "id": 85,
@@ -3982,33 +3766,6 @@ const QUESTIONS = [{
   "answerTexts": ["ホスト名とIPアドレスの静的な対応を定義する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 147,
-  "source": "想定",
-  "type": "single",
-  "question": "デフォルトゲートウェイを設定するipコマンドの記述として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip gateway set 192.168.1.1"
-  }, {
-    "label": "B",
-    "text": "ip default-route 192.168.1.1"
-  }, {
-    "label": "C",
-    "text": "ip net gateway 192.168.1.1"
-  }, {
-    "label": "D",
-    "text": "ip route add default via 192.168.1.1"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["デフォルトゲートウェイを設定するipコマンドの記述として誤ってい"],
-  "answerHints": ["ip net"],
-  "answerTexts": ["ip net gateway 192.168.1.1"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
   "id": 148,
   "source": "想定",
   "type": "single",
@@ -4117,33 +3874,6 @@ const QUESTIONS = [{
   "answerTexts": ["-tlnp"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 152,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/resolv.confの役割として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ホスト名とIPアドレスの静的マッピング"
-  }, {
-    "label": "B",
-    "text": "ネットワークインターフェースの設定"
-  }, {
-    "label": "C",
-    "text": "DNSリゾルバの設定（参照するDNSサーバーの指定）"
-  }, {
-    "label": "D",
-    "text": "ルーティングテーブルの設定"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/resolv.confの役割として誤ってい"],
-  "answerHints": ["ネットワークインターフェース"],
-  "answerTexts": ["ネットワークインターフェースの設定"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
   "id": 153,
   "source": "想定",
   "type": "single",
@@ -4196,33 +3926,6 @@ const QUESTIONS = [{
   "answerKeys": ["/etc/resolv.confの役割として正しいも"],
   "answerHints": ["DNS"],
   "answerTexts": ["DNSリゾルバの設定（参照するDNSサーバーの指定）"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 155,
-  "source": "想定",
-  "type": "single",
-  "question": "/etc/resolv.confの役割として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ルーティングテーブルの設定"
-  }, {
-    "label": "B",
-    "text": "DNSリゾルバの設定（参照するDNSサーバーの指定）"
-  }, {
-    "label": "C",
-    "text": "ネットワークインターフェースの設定"
-  }, {
-    "label": "D",
-    "text": "ホスト名とIPアドレスの静的マッピング"
-  }],
-  "answer": ["D"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["/etc/resolv.confの役割として誤ってい"],
-  "answerHints": ["ホスト"],
-  "answerTexts": ["ホスト名とIPアドレスの静的マッピング"],
   "chap": "第11章 ネットワークの基礎"
 }, {
   "id": 156,
@@ -4360,60 +4063,6 @@ const QUESTIONS = [{
   "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
   "chap": "第11章 ネットワークの基礎"
 }, {
-  "id": 161,
-  "source": "想定",
-  "type": "single",
-  "question": "nmcliコマンドの用途として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "パケットキャプチャを行う"
-  }, {
-    "label": "B",
-    "text": "DNSキャッシュをクリアする"
-  }, {
-    "label": "C",
-    "text": "NetworkManagerをコマンドラインから操作する"
-  }, {
-    "label": "D",
-    "text": "ネットワークの帯域幅を測定する"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["nmcliコマンドの用途として誤ってい"],
-  "answerHints": ["パケットキャプチャ"],
-  "answerTexts": ["パケットキャプチャを行う"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 162,
-  "source": "想定",
-  "type": "single",
-  "question": "nmcliコマンドの用途として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "DNSキャッシュをクリアする"
-  }, {
-    "label": "B",
-    "text": "ネットワークの帯域幅を測定する"
-  }, {
-    "label": "C",
-    "text": "パケットキャプチャを行う"
-  }, {
-    "label": "D",
-    "text": "NetworkManagerをコマンドラインから操作する"
-  }],
-  "answer": ["A"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["nmcliコマンドの用途として誤ってい"],
-  "answerHints": ["DNS"],
-  "answerTexts": ["DNSキャッシュをクリアする"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
   "id": 163,
   "source": "想定",
   "type": "single",
@@ -4466,33 +4115,6 @@ const QUESTIONS = [{
   "answerKeys": ["nmcliコマンドの用途として正しいも"],
   "answerHints": ["NetworkManager"],
   "answerTexts": ["NetworkManagerをコマンドラインから操作する"],
-  "chap": "第11章 ネットワークの基礎"
-}, {
-  "id": 165,
-  "source": "想定",
-  "type": "single",
-  "question": "デフォルトゲートウェイを設定するipコマンドの記述として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ip gateway set 192.168.1.1"
-  }, {
-    "label": "B",
-    "text": "ip default-route 192.168.1.1"
-  }, {
-    "label": "C",
-    "text": "ip route add default via 192.168.1.1"
-  }, {
-    "label": "D",
-    "text": "ip net gateway 192.168.1.1"
-  }],
-  "answer": ["B"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["デフォルトゲートウェイを設定するipコマンドの記述として誤ってい"],
-  "answerHints": ["ip default"],
-  "answerTexts": ["ip default-route 192.168.1.1"],
   "chap": "第11章 ネットワークの基礎"
 }, {
   "id": 166,
@@ -5599,33 +5221,6 @@ const QUESTIONS = [{
   "answerTexts": ["iptables -P INPUT DROP"],
   "chap": "第12章 セキュリティ"
 }, {
-  "id": 207,
-  "source": "想定",
-  "type": "single",
-  "question": "GPG（GnuPG）の用途として誤っているものはどれか。",
-  "choices": [{
-    "label": "A",
-    "text": "ファイルシステムの暗号化"
-  }, {
-    "label": "B",
-    "text": "データの暗号化とデジタル署名"
-  }, {
-    "label": "C",
-    "text": "パスワードのハッシュ化"
-  }, {
-    "label": "D",
-    "text": "ネットワークトラフィックの暗号化"
-  }],
-  "answer": ["C"],
-  "selectCount": 1,
-  "identifyHint": "",
-  "decisionKey": "",
-  "mnemonic": "",
-  "answerKeys": ["GPG（GnuPG）の用途として誤ってい"],
-  "answerHints": ["パスワード"],
-  "answerTexts": ["パスワードのハッシュ化"],
-  "chap": "第12章 セキュリティ"
-}, {
   "id": 208,
   "source": "想定",
   "type": "single",
@@ -6590,13 +6185,17 @@ function App() {
             };
           });
         }
+        // このブロックテストで間違えた問題を lastScore に持たせ、「間違えた問題をやり直す」導線に使う。
+        const sectionMissedIds = new Set(testResults.filter(r => !r.ok).map(r => r.id));
+        const sectionMissed = testQueue.filter(q => sectionMissedIds.has(q.id));
         setLastScore({
           correct,
           total,
           pct,
           badge,
           pass,
-          full: fullBlock
+          full: fullBlock,
+          missed: sectionMissed
         });
         setScreen("result");
       } else if (testMode === "exam") {
@@ -7983,7 +7582,7 @@ function App() {
     const isExam = testMode === "exam";
     const isExamMiss = testMode === "exammiss";
     const isFlagged = testMode === "flagged";
-    const runTitle = isSection ? `${sectionLabels[secIdx]} テスト` : isExam ? "🎯 総合テスト（模試）" : isExamMiss ? "🔁 総合テストの覚え直し" : isFlagged ? "🔖 要復習に挑戦" : isReview ? "🔁 間違えた問題に挑戦" : isRandom ? `🎲 ${randomLabel} ランダム` : `第${studyChunk + 1}セット チェック`;
+    const runTitle = isSection ? `${sectionLabels[secIdx]} テスト` : isExam ? "🎯 総合テスト（模試）" : isExamMiss ? "🔁 間違えた問題の覚え直し" : isFlagged ? "🔖 要復習に挑戦" : isReview ? "🔁 間違えた問題に挑戦" : isRandom ? `🎲 ${randomLabel} ランダム` : `第${studyChunk + 1}セット チェック`;
     return /*#__PURE__*/React.createElement("div", {
       style: wrap
     }, styleTag, /*#__PURE__*/React.createElement("div", {
@@ -8795,11 +8394,18 @@ function App() {
         marginTop: 6,
         lineHeight: 1.7
       }
-    }, "\u3042\u3068", Math.max(1, Math.ceil(s.total * PASS_PCT / 100) - s.correct), "\u554F\u3067\u5408\u683C\uFF08", PASS_PCT, "%\uFF09\u3002", /*#__PURE__*/React.createElement("br", null), "\u899A\u3048\u76F4\u3057\u3066\u3082\u3046\u4E00\u5EA6\u3002")), /*#__PURE__*/React.createElement("div", {
+    }, "\u3042\u3068", Math.max(1, Math.ceil(s.total * PASS_PCT / 100) - s.correct), "\u554F\u3067\u5408\u683C\uFF08", PASS_PCT, "%\uFF09\u3002", /*#__PURE__*/React.createElement("br", null), "\u899A\u3048\u76F4\u3057\u3066\u3082\u3046\u4E00\u5EA6\u3002")), s.missed && s.missed.length > 0 && /*#__PURE__*/React.createElement("button", {
+      onClick: () => startExamMisses(s.missed),
+      style: {
+        ...primaryBtn("linear-gradient(90deg,#e0a830,#f6c247)"),
+        width: "100%",
+        marginTop: 18
+      }
+    }, "\uD83D\uDD01 \u9593\u9055\u3048\u305F\u554F\u984C\u3092\u3084\u308A\u76F4\u3059\uFF08", s.missed.length, "\u554F\uFF09"), /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
         gap: 10,
-        marginTop: 26
+        marginTop: 12
       }
     }, /*#__PURE__*/React.createElement("button", {
       onClick: () => openTestPick(secIdx),
